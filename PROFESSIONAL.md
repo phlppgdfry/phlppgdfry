@@ -4,21 +4,24 @@
 
 ## Software, operations and business context 🛠
 
-I'm **Philippe Godfroy**, a self-taught developer and entrepreneur based in **Knokke-Heist, Belgium**, originally from Bruges. I've been learning and building independently since around 2010.
+I'm **Philippe Godfroy**, a self-taught developer and entrepreneur based in **Flanders, Belgium**. I've been learning and building independently since around 2010.
 
-My work spans native applications, APIs, data pipelines, operational dashboards and business analysis. I enjoy connecting the business question to the implementation, including the less glamorous details: state, permissions, failure handling, documentation and release work.
+My work spans native applications, APIs, data pipelines, operational dashboards, business analysis and open-source security research. I enjoy connecting the business question to the implementation, including the less glamorous details: state, permissions, failure handling, documentation and release work.
 
 ## Choose a technical walkthrough
 
 | Project | Demonstrates | Current scope |
 | :--- | :--- | :--- |
+| [github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence) | Registry forensics, git ancestry checks and evidence-backed corrections to the GitHub Advisory Database | Open-source CLI; three corrections merged with analyst credit |
+| [Excel Hell](https://github.com/phlppgdfry/excel-hell) | Rules as data, owner decision sheets, measured detection and reconciliation | Released case (v1.0.0) |
+| [Upstream fixes](README.md#open-source--security) | Small, tested pull requests to Supabase Storage, ElevenLabs SDKs and poetry-core | Merged and in-review PRs listed live |
 | [PortOps AI](https://github.com/phlppgdfry/portops-ai) | Domain rules, scoped agent tools, evidence and human approval | Local .NET prototype; production integration planned |
 | [DocuRelay Field](https://github.com/phlppgdfry/docurelay-field) | MAUI, SQLite persistence, API contracts, upload retries and processing | Portfolio app with verified Android emulator workflow |
 | [Shipment Tracking](https://github.com/phlppgdfry/shipment-tracking-platform) | .NET, Clean Architecture, CQRS and logistics visibility | Portfolio platform |
 | [Business Central operations](https://github.com/phlppgdfry/business-central-agentic-operations) | AI-assisted order workflow, approval and audit trail | Portfolio project |
 | [Sensor Data Platform](https://github.com/phlppgdfry/environmental-sensor-data-platform) | Python provisioning, IoT telemetry, analytics and reporting | Data engineering portfolio |
-| [Fabric Data Platform](https://github.com/phlppgdfry/fabric-lottery-data-platform) | Medallion architecture, data modelling and a staged Fabric build | Early learning scaffold |
-| [MirrorMate](https://github.com/phlppgdfry/MirrorMate-App) | Native Mac interaction, camera integration and product delivery | App showcase; private source |
+| [Fabric Data Platform](https://github.com/phlppgdfry/fabric-lottery-data-platform) | Medallion architecture, data modelling and fault-injected pipeline runs | Working local pipeline on DuckDB; Fabric stage planned |
+| [MirrorMate](https://github.com/phlppgdfry/MirrorMate-App) | Native Mac interaction, camera integration and product delivery | In the App Store; private source |
 | [ClickTrack](https://github.com/phlppgdfry/ClickTrack) | Local activity analytics and macOS distribution | Downloadable app |
 
 ## Watch a real workflow
@@ -60,7 +63,8 @@ A recorded Android emulator demonstration from the project repository.
 | Power Platform | Power Apps (PCF components), Power Automate, Dataverse and Copilot Studio designs |
 | Cloud & delivery | Azure (Container Apps, Bicep), Docker, GitHub Actions, GitHub Packages and Vercel |
 | Testing & observability | Playwright, pytest, xUnit, Testcontainers, k6, Grafana and OpenTelemetry |
-| AI workflows | Claude, OpenAI, local models with Ollama, retrieval, bounded tools, evaluation sets and review steps |
+| AI workflows | Claude, OpenAI, ElevenLabs agents, local models with Ollama, retrieval, bounded tools, evaluation sets and review steps |
+| Security | CodeQL, Dependabot, secret scanning, GitHub Advisory Database, OSV ranges and registry artifact checks |
 | Business analysis | BPMN, requirements, Gherkin acceptance criteria, KPI design, prioritisation and UAT |
 
 **[Detailed toolbox](TOOLBOX.md)** · **[Business analysis examples](BA_PROFILE.md)**
@@ -89,13 +93,13 @@ The commercial and operational side of my work matters alongside the code.
 
 ## Collaboration
 
-I'm interested in **development, technical business analysis, data and operational software**, including roles that connect these areas. Also happy to discuss focused freelance work or product collaboration.
+I'm interested in **development, technical business analysis, data, operational software and software supply-chain security**, including roles that connect these areas. Also happy to discuss focused freelance work or product collaboration.
 
-**Based in:** Knokke-Heist, Belgium.<br>
+**Based in:** Flanders, Belgium.<br>
 **Languages:** Dutch (native), French (basic), English (professional).
 
 ---
 
 **[Website](https://philippegodfroy.com) · [LinkedIn](https://linkedin.com/in/philippe-godfroy) · [Email](mailto:philippe.godfroy@hotmail.com)**
 
-<img src="assets/coast.gif" width="100%" alt="Animated North Sea waves">
+<img src="assets/coast.gif" width="100%" alt="Animated waves and a kite">

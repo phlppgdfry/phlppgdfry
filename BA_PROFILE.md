@@ -13,13 +13,15 @@ My portfolio connects **processes, data, user journeys and working software**. T
 | Case | Business question | What to inspect |
 | :--- | :--- | :--- |
 | [Storm Night](https://github.com/phlppgdfry/storm-night-disruption-business-analysis) | A storm strands 859 trailers: who sails first, in an order three departments can defend? | 200 simulated nights, 16 executable allocation rules, traceability checked in CI and a [playable war room](https://phlppgdfry.github.io/storm-night-disruption-business-analysis/war-room/?tour) |
+| [ERP migration programme](https://github.com/phlppgdfry/manufacturing-erp-migration-programme) | How does a food manufacturer leave SAP for Business Central without losing control from the client side? | Partner selection, fit-gap, data migration as tested code, go/no-go and rollout (Dutch) |
+| [Excel Hell](https://github.com/phlppgdfry/excel-hell) | Which master-data fixes may a machine make, and which belong to a named business owner? | Rules as data, owner decision sheets, measured detection and a reconciliation that refuses to sign off |
 | [Shipment exceptions](https://github.com/phlppgdfry/shipment-exception-management-business-analysis) | How can an operator tell customers about delays before they call? | Business case, event storming, BPMN, WSJF backlog, Figma prototype, acceptance and a controlled go-live |
 | [Short-sea booking amendments](https://github.com/phlppgdfry/shortsea-booking-functional-analysis) | How do four inconsistent amendment channels become one set of rules that developers, testers and support share? | Functional analysis, business rules, a decision table, user stories and Given/When/Then |
 | [Business Central implementation](https://github.com/phlppgdfry/business-central-implementation-case) | How does a wholesaler move from a 20-year-old package to Business Central without surprises? | Workshops, fit-gap, setup with posting consequences, reconciled data migration, go/no-go and hypercare (Dutch) |
 | [Occupational health scheduling](https://github.com/phlppgdfry/occupational-health-analysis-case) | How does a cancellation reliably free the slot for someone else? | Requirements traced to rules, acceptance tests, a browser prototype and handover (Dutch) |
 | [Process architecture](https://github.com/phlppgdfry/manufacturing-process-architecture-case) | How does a process tree in PowerPoint become a catalogue people actually use? | Capability map, process catalogue with owners, a BPMN convention checked in CI and an order-to-cash model (Dutch) |
 
-Earlier case studies: [Breakfast delivery](https://github.com/phlppgdfry/breakfast-delivery-platform) · [Customer churn](https://github.com/phlppgdfry/customer-churn-analysis) · [GymLabb specification](https://github.com/phlppgdfry/gymlabb-platform-spec) · [Workwear ERP lab](https://github.com/phlppgdfry/workwear-erp-lab). All cases use fictional organisations and illustrative figures. **[All business analysis work →](PROJECTS.md#business-analysis--product-specs)**
+More cases: [AI transformation](https://github.com/phlppgdfry/enterprise-ai-transformation) · [Sales & CRM data quality](https://github.com/phlppgdfry/sales-analytics-crm-data-quality-case) · [Construction digital transformation](https://github.com/phlppgdfry/construction-digital-transformation) · [Breakfast delivery](https://github.com/phlppgdfry/breakfast-delivery-platform) · [Customer churn](https://github.com/phlppgdfry/customer-churn-analysis) · [GymLabb specification](https://github.com/phlppgdfry/gymlabb-platform-spec) · [Workwear ERP lab](https://github.com/phlppgdfry/workwear-erp-lab). All cases use fictional organisations and illustrative figures. **[All business analysis work →](PROJECTS.md#business-analysis--transformation)**
 
 ## Analysis that reaches the implementation
 
@@ -80,4 +82,4 @@ Interested in business analysis, a technical BA role, product discovery or an op
 
 **[Website](https://philippegodfroy.com) · [LinkedIn](https://linkedin.com/in/philippe-godfroy) · [Email](mailto:philippe.godfroy@hotmail.com)**
 
-<img src="assets/coast.gif" width="100%" alt="Animated North Sea waves">
+<img src="assets/coast.gif" width="100%" alt="Animated waves and a kite">

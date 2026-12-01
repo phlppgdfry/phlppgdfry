@@ -5,28 +5,29 @@
 <p align="center">
   <a href="https://philippegodfroy.com"><img src="https://img.shields.io/badge/WEBSITE-c8f135?style=for-the-badge&logo=safari&logoColor=0b1119" alt="Website"></a>
   <a href="https://linkedin.com/in/philippe-godfroy"><img src="https://img.shields.io/badge/LINKEDIN-163448?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://dev.to/phlppgdfry"><img src="https://img.shields.io/badge/DEV.TO-163448?style=for-the-badge&logo=devdotto&logoColor=white" alt="Writing on dev.to"></a>
   <a href="mailto:philippe.godfroy@hotmail.com"><img src="https://img.shields.io/badge/SAY_HELLO-163448?style=for-the-badge&logo=gmail&logoColor=55ddec" alt="Email Philippe"></a>
 </p>
 
 <p align="center">
 <a href="https://github.com/phlppgdfry/ClickTrack/releases"><img src="assets/action-download.svg" width="258" alt="Download a Mac app — ClickTrack releases"></a>
-<a href="https://phlppgdfry.github.io/terminal-operating-system-sim/"><img src="assets/action-demo.svg" width="258" alt="Try a browser demo — terminal operations simulator"></a>
-<a href="assets/docurelay-demo.gif"><img src="assets/action-watch.svg" width="258" alt="Watch the existing DocuRelay Android walkthrough"></a>
+<a href="https://phlppgdfry.github.io/terminal-operating-system-sim/?tour"><img src="assets/action-demo.svg" width="258" alt="Try a browser demo — terminal operations simulator"></a>
+<a href="https://dev.to/phlppgdfry/the-vulnerable-releases-dependabot-never-warns-you-about-2leg"><img src="assets/action-read.svg" width="258" alt="Read the research — the advisory says you're safe, the code says otherwise"></a>
 </p>
 
-<p align="center"><b><a href="#explore-the-harbor">Harbor map</a> · <a href="#featured-projects">Featured projects</a> · <a href="#project-arcade">Project arcade</a> · <a href="#side-quest-of-the-month">Side quest</a> · <a href="#dispatch-log">Activity</a> · <a href="#off-duty">Off duty</a></b></p>
+<p align="center"><b><a href="#now-shipping">Now shipping</a> · <a href="#open-source--security">Open source</a> · <a href="#featured-projects">Featured</a> · <a href="#project-arcade">Project arcade</a> · <a href="#the-toolbox">Toolbox</a> · <a href="#side-quest">Side quest</a> · <a href="#dispatch-log">Activity</a> · <a href="#off-duty">Off duty</a></b></p>
 
 ## Hi, I'm Philippe 👋
 
-A self-taught builder from **Bruges → Knokke-Heist, Belgium**. I like turning vague things into working things: a port operations desk, an offline mobile workflow, a tiny Mac utility, a data pipeline, or a business case with an actual next step.
+A self-taught builder from **Flanders, Belgium**. I like turning vague things into working things: a port operations desk, an offline mobile workflow, a tiny Mac utility, a data migration that refuses to lie, or a security advisory that finally matches the code.
 
 **Half business brain, half terminal window.** I enjoy the space where software meets operations: understanding the problem, shaping the workflow, building a useful first version, and finding out what breaks.
 
 ```yaml
 philippe:
-  home_base: Belgian coast
+  home_base: Flanders, Belgium
   building_since: "~2010"
-  interests: [logistics, data, AI, native apps, business analysis]
+  interests: [logistics, data, AI, native apps, business analysis, open-source security]
   default_mode: "understand → prototype → test → improve"
   side_quests: enabled
   scope_creep: investigating
@@ -36,91 +37,104 @@ philippe:
 
 | If you're here for… | Take this route |
 | :--- | :--- |
+| 🛡 Open source, security research and upstream fixes | [Open source & security](#open-source--security) |
 | 🍎 Apps, product decisions and indie development | [The indie workshop](INDIE_DEV.md) |
 | 🧠 Requirements, processes and business cases | [Business analysis portfolio](BA_PROFILE.md) |
 | 🛠 Engineering, experience and collaboration | [Professional profile](PROFESSIONAL.md) |
 | 🌊 The human behind the repositories | [Off-duty Philippe](PERSONAL.md) |
 | 🗂 Everything I've put on the public shelf | [Full project catalog](PROJECTS.md) |
 
-## Studio Noord · Figma product design
+## Now shipping
 
-**From a design question to an interactive portfolio case.** A fictional creative festival connects FigJam, Design (including Draw and Motion), Slides and Make, with an independent browser implementation and a six-slide native case pitch.
+<!-- reviewed: 2026-12-01 · Now shipping -->
 
-[Try the two-minute tour](https://phlppgdfry.github.io/studio-noord-design-case-study/?tour#playground) · [Read the case & source](https://github.com/phlppgdfry/studio-noord-design-case-study) · [Open the Figma pitch](https://www.figma.com/slides/tZ9ynsDG41cgBAsAAk4Bjd)
+**1 December 2026 · My first three GitHub Advisory Database corrections were merged.** Each advisory showed an *Affected versions* range that stopped too early, so a release that still contained the vulnerable code looked safe to anyone reading the advisory page. I proved each gap from the published packages and their git tags, and GitHub now credits me as **analyst** on [Seroval](https://github.com/advisories/GHSA-p6vx-979v-rg4c), [Snipe-IT](https://github.com/advisories/GHSA-fc33-6w3q-538h) and [music-metadata](https://github.com/advisories/GHSA-53v6-4h7p-p4gj).
 
-Seven interactive labs, a local booking flow, documented design tradeoffs and a completed expert review with a before/after iteration. Twelve model tests and 60 browser checks cover desktop, mobile emulation and accessibility rules. Independent practice with AI assistance; participant research and measured impact remain proposed work.
+Then I asked how often this happens across the whole database. A [reproducible census](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/research/stale-range-census.md) went through 9,228 entries with a displayed range: 280 disagree with the machine data, 89 are confirmed by git ancestry and **60 by the code itself** (4 critical, 20 high). The four criticals are submitted as corrections.
 
-## Delivery boards & reusable packages
+[The tool: github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence) · [Write-up on dev.to](https://dev.to/phlppgdfry/the-vulnerable-releases-dependabot-never-warns-you-about-2leg) · [Earn your own first credit](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/first-advisory-credit.md)
 
-**One working demo, three reusable pieces.** Shipment Desk connects a SQL-backed API, shared .NET evidence contracts and JavaScript KPI calculations. All three packages are public **0.2.0 previews**.
+**Earlier this autumn**
 
-**Choose your next step:** [Try the demo](https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/DEMO.md) · [Watch 22 seconds](https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/assets/shipment-desk-walkthrough.mp4) · [Inspect the checks](https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/VERIFICATION.md)
+- **18 Nov** · [elevenlabs-js#484](https://github.com/elevenlabs/elevenlabs-js/pull/484) merged: documents how to contract-test agent tools offline.
+- **16 Nov** · [supabase/storage#1616](https://github.com/supabase/storage/pull/1616) merged: uploads now honour cancellation signals. Found and proven in the [Storage Engineering Lab](https://github.com/phlppgdfry/storage-engineering-lab).
+- **5 Nov** · [Excel Hell v1.0.0](https://github.com/phlppgdfry/excel-hell/releases/tag/v1.0.0): a legacy master-data cleansing pipeline for an ERP migration. [Walk the descent →](https://phlppgdfry.github.io/excel-hell/)
+- **Nov** · [HarborVoice AI](https://github.com/phlppgdfry/harborvoice-ai): ElevenLabs voice agents for a fictional port terminal, with tool contracts, human review and re-runnable evidence. [Open the workspace →](https://phlppgdfry.github.io/harborvoice-ai/app.html)
 
-The delivery boards link completed work to evidence and identify the next three planned tasks. Logistics has a released connected demonstration; the data board tracks follow-up work across three separate cases.
+[Every dated milestone →](MILESTONES.md)
 
-| Delivery board | Scope |
-| :--- | :--- |
-| [Logistics Operations Roadmap](https://github.com/users/phlppgdfry/projects/6) | PortOps, shipment tracking, terminal integration and reusable package delivery |
-| [Data Platform Delivery](https://github.com/users/phlppgdfry/projects/7) | Harbor Pulse, mobility/weather ETL and environmental telemetry |
+## Open source & security
 
-| Published package | Use it for | Documentation |
+**Small, proven fixes to software other people depend on.** Every pull request comes with a reproduction and tests. When the bug is in data instead of code, the correction comes with the registry artifact that proves it.
+
+<!-- OSS:START -->
+**5 merged upstream** · **19 in review** · [all pull requests](https://github.com/search?q=is%3Apr+author%3Aphlppgdfry+-user%3Aphlppgdfry&type=pullrequests&s=created&o=desc)
+
+| Merged code | Change | Merged |
 | :--- | :--- | :--- |
-| [Shipment Tracking API · Docker](https://github.com/users/phlppgdfry/packages/container/package/shipment-tracking-api) | Run the SQL-backed API with synthetic demo data | [Run the container](https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/PACKAGE.md) |
-| [PortOps.Contracts · NuGet](https://github.com/users/phlppgdfry/packages/nuget/package/PortOps.Contracts) | Reuse evidence, bookings, vehicle observations and readiness read models in .NET | [Contracts and installation](https://github.com/phlppgdfry/portops-ai/blob/main/src/PortOps.Contracts/README.md) |
-| [Logistics KPI Utils · npm](https://github.com/users/phlppgdfry/packages/npm/package/logistics-kpi-utils) | Calculate dwell time, signed delay and completed-arrival on-time rates | [Metric definitions and examples](https://github.com/phlppgdfry/logistics-kpi-utils) |
+| [elevenlabs/elevenlabs-js#484](https://github.com/elevenlabs/elevenlabs-js/pull/484) | docs\(agents\): demonstrate offline application tool contract testing | 2026-11-18 |
+| [supabase/storage#1616](https://github.com/supabase/storage/pull/1616) | fix\(file\): honor upload cancellation signals | 2026-11-16 |
 
-GitHub's npm and NuGet registries require authentication for installation; both releases also provide downloadable artifacts. The container is public. Examples use synthetic data, and package publication does not imply a production deployment.
+**Credited as analyst** on 3 reviewed GitHub security advisories: [GHSA-fc33-6w3q-538h](https://github.com/advisories/GHSA-fc33-6w3q-538h) (Snipe-IT) · [GHSA-p6vx-979v-rg4c](https://github.com/advisories/GHSA-p6vx-979v-rg4c) (Seroval) · [GHSA-53v6-4h7p-p4gj](https://github.com/advisories/GHSA-53v6-4h7p-p4gj) (music-metadata)
 
-<a href="https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/DEMO.md"><img src="https://raw.githubusercontent.com/phlppgdfry/shipment-tracking-platform/master/docs/assets/shipment-desk-desktop.png" width="900" alt="Actual Shipment Desk baseline: synthetic records, real API, SQL persistence, source evidence and package-powered KPIs"></a>
+**In review:** [github/advisory-database (11)](https://github.com/github/advisory-database/pulls?q=is%3Apr+author%3Aphlppgdfry) · [badger/home (2)](https://github.com/badger/home/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/elevenlabs-python](https://github.com/elevenlabs/elevenlabs-python/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/showcase](https://github.com/elevenlabs/showcase/pulls?q=is%3Apr+author%3Aphlppgdfry) · [primer/react](https://github.com/primer/react/pulls?q=is%3Apr+author%3Aphlppgdfry) · [python-poetry/poetry-core](https://github.com/python-poetry/poetry-core/pulls?q=is%3Apr+author%3Aphlppgdfry) · [supabase/storage](https://github.com/supabase/storage/pulls?q=is%3Apr+author%3Aphlppgdfry)
 
-**Latest delivery · 22 October:** [PortFlow terminal-event contract](https://github.com/phlppgdfry/portflow-terminal-case-study/blob/main/integrations/terminal-event-contract.md) — run a gate → yard → hold → departure scenario with one Python command. Fourteen new acceptance tests verify ordering, holds and replay; [all 52 PortFlow tests and CI checks pass](https://github.com/phlppgdfry/portflow-terminal-case-study/actions/runs/39774929932). Standalone synthetic reference, with reconciliation rules and explicit integration limits.
+<sub>Snapshot: 2026-12-01 UTC · Pull requests to repositories I do not own, from GitHub search. Closed-unmerged and practice PRs are left out; advisory credits come from merged Advisory Database corrections.</sub>
+<!-- OSS:END -->
 
-[Uitleg in het Nederlands: wat dit toevoegt en hoe je het onderhoudt →](PROJECTS_AND_PACKAGES_NL.md)
+| My own open tooling | What it does |
+| :--- | :--- |
+| [github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence) | `ghsi`: finds, verifies and drafts evidence-backed corrections to the GitHub Advisory Database. Open to contributors, with [good first issues](https://github.com/phlppgdfry/github-security-intelligence/labels/good%20first%20issue). |
+| [python-packaging-differential](https://github.com/phlppgdfry/python-packaging-differential) | 15,455 version and marker inputs through `packaging`, uv and poetry-core, with every difference explained and sourced. It found the bug behind [poetry-core#1006](https://github.com/python-poetry/poetry-core/pull/1006). |
+| [elevenlabs-webhook-conformance](https://github.com/phlppgdfry/elevenlabs-webhook-conformance) | The same 30 signed webhook inputs against the hand-written verifier of all eight official ElevenLabs SDKs. |
+| [standard-webhooks-vectors](https://github.com/phlppgdfry/standard-webhooks-vectors) | Prototype: shared test vectors for every Standard Webhooks library. |
+| [storage-doctor](https://github.com/phlppgdfry/storage-doctor) | Local REST, S3 and TUS diagnostics for Supabase Storage, with verified regression evidence and a GitHub Action. |
 
-## Explore the harbor
-
-Four districts, one slightly overcommitted builder. **Click a district to enter.**
-
-<a href="INDIE_DEV.md"><img src="assets/district-apps.svg" width="100%" alt="App Dock — explore Mac apps and indie development"></a>
-<a href="PROJECTS.md#data-engineering--analytics"><img src="assets/district-data.svg" width="100%" alt="Data Warehouse — explore pipelines and analytics"></a>
-<a href="PROJECTS.md#ai-developer-tools--learning"><img src="assets/district-ai.svg" width="100%" alt="AI Lab — explore local models and developer experiments"></a>
-<a href="PROJECTS.md#ports-logistics--operations"><img src="assets/district-operations.svg" width="100%" alt="Operations Tower — explore ports and operational software"></a>
-
-[App Dock](INDIE_DEV.md) · [Data Warehouse](PROJECTS.md#data-engineering--analytics) · [AI Lab](PROJECTS.md#ai-developer-tools--learning) · [Operations Tower](PROJECTS.md#ports-logistics--operations)
+**Writing:** [The advisory says you're safe. The code says otherwise.](https://dev.to/phlppgdfry/the-vulnerable-releases-dependabot-never-warns-you-about-2leg) · [168 repositories, 899 Dependabot alerts, one sweep](https://dev.to/phlppgdfry/168-repositories-899-dependabot-alerts-one-sweep-382k)
 
 ## Featured projects
 
-Seven projects, each with a different job to do. Open the screenshots and build notes for a closer look.
+Seven projects, each with a different job to do. Open the stories behind the builds for a closer look.
+
+### 🛡 Advisory corrections — github-security-intelligence
+
+<a href="https://github.com/phlppgdfry/github-security-intelligence"><img src="assets/cover-security.svg" width="100%" alt="🛡 Advisory corrections — open-source security research · The advisory says safe. The code disagrees."></a>
+
+A Python CLI that compares reviewed GitHub advisories with what npm, PyPI and the other registries actually published, flags contradictions, and builds an evidence pack for a human to check before anything is submitted.
+
+**Open-source CLI · Python / GitHub API / registry forensics.** [Repository →](https://github.com/phlppgdfry/github-security-intelligence) · [Census →](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/research/stale-range-census.md)
+
+<details>
+<summary><b>Behind the build: a lead is a question, not a finding</b></summary>
+
+**Problem:** an advisory stores its affected versions twice: the machine range that Dependabot reads, and the range the advisory page displays. When they disagree, a person reading the page is told a vulnerable release is safe.
+
+**Design choice:** the tool only generates leads. Each correction is checked against tags, fix commits and the published tarball before submission. Two of the first seven leads could only be confirmed by unpacking the npm package and diffing the vulnerable function.
+
+**Next iteration:** crates.io, RubyGems and Packagist checks, which are open as starter issues for contributors.
+
+</details>
 
 ### 📬 Where is my delivery? — AI & automation case
 
 <a href="https://github.com/phlppgdfry/logistics-ai-automation-case-study"><img src="assets/cover-mailbox.svg" width="100%" alt="📬 Where is my delivery? — AI & automation case study · Copilot Studio / Power Automate"></a>
 
-A logistics mailbox where half the emails ask what the transport system already knows. A Copilot Studio agent reads each email, a Power Automate flow checks the TMS and 18 policy rules, and the reply goes out in minutes — never to the wrong person. Built in a Power Platform developer environment, the flows decide exactly like the tested code; the reading is measured on a real model in Azure AI Foundry and on the live agent, including 24 emails nobody tuned on.
+A logistics mailbox where half the emails ask what the transport system already knows. A Copilot Studio agent reads each email, a Power Automate flow checks the TMS and 18 policy rules, and the reply goes out in minutes, never to the wrong person.
 
-**Portfolio case study · Copilot Studio / Power Automate / Dataverse / Azure AI Foundry / tested policy code.** [2-minute demo →](https://phlppgdfry.github.io/logistics-ai-automation-case-study/demo/?tour) · [Case →](https://github.com/phlppgdfry/logistics-ai-automation-case-study)
+**Portfolio case study · Copilot Studio / Power Automate / Dataverse / Azure AI Foundry.** [2-minute demo →](https://phlppgdfry.github.io/logistics-ai-automation-case-study/demo/?tour) · [Case →](https://github.com/phlppgdfry/logistics-ai-automation-case-study)
 
 <details>
 <summary><b>Behind the build: the model reads, the rules decide</b></summary>
 
-**Problem:** the quick demo gives a model the mailbox, a TMS tool and a send button. On a 48-email evaluation set that design harms in 23 cases: data to strangers, stale answers, cheerful status lines to angry customers, reply loops.
+**Problem:** the quick demo gives a model the mailbox, a TMS tool and a send button. On a 48-email evaluation set that design causes harm in 23 cases: data to strangers, stale answers, cheerful status lines to angry customers, reply loops.
 
-**Design choice:** an agent without tools that only returns JSON; a flow with a read-only connector, sender authorisation per shipment and named rules; approved templates instead of generated text. Result: 48/48, zero harm, enforced in CI.
+**Design choice:** an agent without tools that only returns JSON; a flow with a read-only connector, sender authorisation per shipment and named rules; approved templates instead of generated text. Result: 48/48, zero harm, enforced in CI. The agent and flows are built in a Power Platform developer environment, and the reading step is measured on a real model in Azure AI Foundry and on the live agent, including 24 emails nobody tuned on.
 
-**Next iteration:** build the agent and flow in a real tenant and run the agent's own evaluation. The browser demo uses a deterministic stand-in for the reading step; the company and figures are fictional.
+**Next iteration:** connect a real shared mailbox. The browser demo uses a deterministic stand-in for the reading step; the company and figures are fictional.
 
 [Read the business case: capacity is not cash](https://github.com/phlppgdfry/logistics-ai-automation-case-study/blob/main/docs/05-business-case/business-case.md)
 
 </details>
-
-### 🚢 Logistics Master
-
-<a href="https://github.com/phlppgdfry/Logistics-Master"><img src="assets/cover-logistics.svg" width="100%" alt="🚢 Logistics Master — Portfolio hub · Prototypes and research"></a>
-
-A central hub for terminal simulations, yard capacity, shipment visibility, empty-mileage tools and operational intelligence.
-
-**Portfolio hub · Prototypes and research.** [Explore the hub →](https://github.com/phlppgdfry/Logistics-Master)
-
 
 ### 🧭 PortOps AI
 
@@ -128,7 +142,7 @@ A central hub for terminal simulations, yard capacity, shipment visibility, empt
 
 Investigate RoRo readiness, conflicting evidence and booking exceptions. Prepare an action draft for human review.
 
-**Working local prototype · C# / .NET.** [Explore the prototype →](https://github.com/phlppgdfry/portops-ai)
+**Working local prototype · C# / .NET.** [Explore the prototype →](https://github.com/phlppgdfry/portops-ai) · [Live overview →](https://phlppgdfry.github.io/portops-ai/)
 
 <details>
 <summary><b>Behind the build: an answer needs a source</b></summary>
@@ -143,58 +157,26 @@ Investigate RoRo readiness, conflicting evidence and booking exceptions. Prepare
 
 </details>
 
-### 🖱 ClickTrack
+### 🔥 Excel Hell — ERP data migration
 
-<a href="https://github.com/phlppgdfry/ClickTrack"><img src="assets/cover-clicktrack.svg" width="100%" alt="🖱 ClickTrack — macOS app · Direct download"></a>
+<a href="https://github.com/phlppgdfry/excel-hell"><img src="assets/cover-excelhell.svg" width="100%" alt="🔥 Excel Hell — ERP data migration case · Nine circles of dirty data. One honest verdict."></a>
 
-Local analytics for clicks, keystroke counts, scrolls and focus rhythm. Data stays on your Mac.
+A fictional Flemish wholesaler replaces an ERP from 1996. Its master data lives in twelve spreadsheets that disagree with each other. **DANTE** descends through nine circles of dirty data, repairs what it can prove, routes the rest to the person who owns the answer, and then refuses to sign off.
 
-**macOS app · Direct download.** [Downloads →](https://github.com/phlppgdfry/ClickTrack/releases) · [Project →](https://github.com/phlppgdfry/ClickTrack)
-
-<details>
-<summary><b>View the real product screenshot</b></summary>
-
-<img src="assets/clicktrack.png" width="720" alt="🖱 ClickTrack — screenshot from the project repository">
-
-</details>
+**Released case · Python / rules as data / reconciliation.** [Walk the descent →](https://phlppgdfry.github.io/excel-hell/) · [Repository →](https://github.com/phlppgdfry/excel-hell)
 
 <details>
-<summary><b>Behind the build: the release is its own product</b></summary>
+<summary><b>Behind the build: the totals only look right</b></summary>
 
-**Problem:** source code and the version a user downloads can move at different speeds.
+**Problem:** a cleansing script that fixes everything it touches will happily "fix" a customer number that only finance can confirm.
 
-**Design choice:** make the public notarized v1.0.2 legacy Pro build distinguishable from the newer license-key workstream.
+**Design choice:** the rules live in a registry as data, each with an action, an owner and a written rationale. What a machine may not decide goes out as one decision sheet per owner and comes back filled in; an owner can answer a question but cannot overturn a rejection. The run ends with a reconciliation that fails on purpose while the totals still disagree.
 
-**Next iteration:** a fresh signed and notarized archive for the license-key flow before it replaces the public download. Packaging belongs on the roadmap alongside features.
+**Guard rail:** detection is measured against a planted ground truth, and CI fails if the engine ever reads that file or imports the scorer.
 
-[Read the release notes](https://github.com/phlppgdfry/ClickTrack/releases/tag/v1.0.2)
-
-</details>
-
-### 🪞 MirrorMate
-
-<a href="https://github.com/phlppgdfry/MirrorMate-App"><img src="assets/cover-mirrormate.svg" width="100%" alt="🪞 MirrorMate — macOS app · SwiftUI / AVFoundation"></a>
-
-A floating Mac camera mirror with keyboard shortcuts and appearance controls.
-
-**macOS app · SwiftUI / AVFoundation.** [App Store →](https://apps.apple.com/us/app/mirrormate-menubar-mirror/id6752225278) · [Showcase →](https://github.com/phlppgdfry/MirrorMate-App)
-
-<details>
-<summary><b>View the real product screenshot</b></summary>
-
-<img src="assets/mirrormate.png" width="720" alt="🪞 MirrorMate — screenshot from the project repository">
+[Open the audit report](https://phlppgdfry.github.io/excel-hell/audit-report.html)
 
 </details>
-
-
-### 🏗 Fabric Data Platform
-
-<a href="https://github.com/phlppgdfry/fabric-lottery-data-platform"><img src="assets/cover-fabric.svg" width="100%" alt="🏗 Fabric Data Platform — Early scaffold · Data engineering learning lab"></a>
-
-A staged Microsoft Fabric learning build: synthetic events, Bronze/Silver/Gold layers, PySpark, SQL and dbt.
-
-**Early scaffold · Data engineering learning lab.** [Architecture and build plan →](https://github.com/phlppgdfry/fabric-lottery-data-platform)
-
 
 ### 📱 DocuRelay Field
 
@@ -202,7 +184,7 @@ A staged Microsoft Fabric learning build: synthetic events, Bronze/Silver/Gold l
 
 Capture evidence offline, keep it in a durable SQLite queue, then sync to an ASP.NET Core processing workflow.
 
-**Working portfolio demo · .NET MAUI / SQLite.** [Project →](https://github.com/phlppgdfry/docurelay-field) · [Existing walkthrough →](assets/docurelay-demo.gif)
+**Working portfolio demo · .NET MAUI / SQLite.** [Project →](https://github.com/phlppgdfry/docurelay-field) · [Recorded walkthrough →](assets/docurelay-demo.gif)
 
 <details>
 <summary><b>View the real product screenshot</b></summary>
@@ -224,34 +206,98 @@ Capture evidence offline, keep it in a durable SQLite queue, then sync to an ASP
 
 </details>
 
-## On the workbench 🔧
+### 🖱 ClickTrack
 
-| Focus | What I'm exploring |
-| :--- | :--- |
-| [Where is my delivery?](https://github.com/phlppgdfry/logistics-ai-automation-case-study) | A Copilot Studio agent and Power Automate flows, built and verified; reading measured on a real model |
-| [PortOps AI](https://github.com/phlppgdfry/portops-ai) | Operational evidence, bounded agent tools and approval workflows |
-| [Fabric Data Platform](https://github.com/phlppgdfry/fabric-lottery-data-platform) | Data modelling, Medallion architecture and a staged engineering build |
-| [Construction digital transformation](https://github.com/phlppgdfry/construction-digital-transformation) | Three construction cases running in a real Power Platform environment: Dataverse, Power Automate flows and approvals |
+<a href="https://github.com/phlppgdfry/ClickTrack"><img src="assets/cover-clicktrack.svg" width="100%" alt="🖱 ClickTrack — macOS app · Direct download"></a>
 
-<p align="center">
-  <img src="assets/terminal.gif" width="460" alt="Animated terminal: find the messy workflow, build a working slice, test awkward cases">
-  <img src="assets/pipeline.gif" width="460" alt="Animated Bronze, Silver and Gold data pipeline">
-</p>
+Local analytics for clicks, keystroke counts, scrolls and focus rhythm. Data stays on your Mac.
+
+**macOS app · Direct download.** [Downloads →](https://github.com/phlppgdfry/ClickTrack/releases) · [Website →](https://clicktrackapp.com) · [Project →](https://github.com/phlppgdfry/ClickTrack)
+
+<details>
+<summary><b>View the real product screenshot</b></summary>
+
+<img src="assets/clicktrack.png" width="720" alt="🖱 ClickTrack — screenshot from the project repository">
+
+</details>
+
+<details>
+<summary><b>Behind the build: the release is its own product</b></summary>
+
+**Problem:** source code and the version a user downloads can move at different speeds.
+
+**Design choice:** make the public notarized v1.0.2 legacy Pro build distinguishable from the newer license-key workstream.
+
+**Next iteration:** a fresh signed and notarized archive for the license-key flow before it replaces the public download. Packaging belongs on the roadmap alongside features.
+
+[Read the release notes](https://github.com/phlppgdfry/ClickTrack/releases/tag/v1.0.2)
+
+</details>
+
+### 🪞 MirrorMate & friends — apps in the stores
+
+<a href="INDIE_DEV.md"><img src="assets/cover-mirrormate.svg" width="100%" alt="🪞 MirrorMate & friends — apps in the stores · One Mac app, two iPhone apps, all shipped."></a>
+
+Three small apps that made it through App Store review:
+
+| App | Platform | What it does |
+| :--- | :--- | :--- |
+| [MirrorMate](https://apps.apple.com/us/app/mirrormate-menubar-mirror/id6752225278) | macOS | A floating camera mirror with keyboard shortcuts and appearance controls. [Showcase →](https://github.com/phlppgdfry/MirrorMate-App) |
+| [ReflectBuddy](https://apps.apple.com/us/app/hand-mirror-hd-light-zoom/id6738931920) | iPhone & iPad | A pocket mirror with a ring-light border, zoom and freeze frame. Nothing is saved. |
+| [RingSizer](https://apps.apple.com/us/app/ringsizer-ring-size-tool/id6798043494) | iPhone | Measure a ring or finger on a true-to-scale screen guide; measurements stay on the device. |
+
+<details>
+<summary><b>View the real MirrorMate screenshot</b></summary>
+
+<img src="assets/mirrormate.png" width="720" alt="🪞 MirrorMate — screenshot from the project repository">
+
+</details>
 
 ## Project arcade
 
-Pick a lane. There are operational tools, native apps, enterprise workflows and a few ideas that escaped the notebook.
+Pick a lane. Over a hundred public repositories, from shipped apps to learning labs; these are the good places to start.
 
 | Lane | Good places to start |
 | :--- | :--- |
-| 🚢 **Ports & logistics** | [Where is my delivery? (AI case)](https://github.com/phlppgdfry/logistics-ai-automation-case-study) · [Logistics Master](https://github.com/phlppgdfry/Logistics-Master) · [PortOps AI](https://github.com/phlppgdfry/portops-ai) · [PortPulse](https://github.com/phlppgdfry/portpulse) · [TOS simulator](https://github.com/phlppgdfry/terminal-operating-system-sim) |
-| 📊 **Data engineering & analytics** | [Fabric platform](https://github.com/phlppgdfry/fabric-lottery-data-platform) · [Sensor data platform](https://github.com/phlppgdfry/environmental-sensor-data-platform) · [Belgium mobility/weather ETL](https://github.com/phlppgdfry/belgium-mobility-weather-etl) · [Sales analytics](https://github.com/phlppgdfry/python-data-analytics-project) |
-| 🏢 **Enterprise & .NET** | [Shipment tracking](https://github.com/phlppgdfry/shipment-tracking-platform) · [Business Central operations](https://github.com/phlppgdfry/business-central-agentic-operations) · [DocuRelay](https://github.com/phlppgdfry/docurelay-field) · [Workwear ERP lab](https://github.com/phlppgdfry/workwear-erp-lab) |
-| 🍎 **Apps & utilities** | [ClickTrack](https://github.com/phlppgdfry/ClickTrack) · [MirrorMate](https://github.com/phlppgdfry/MirrorMate-App) · [Health intake case study](https://github.com/phlppgdfry/health-intake-pipeline) |
-| 🤖 **AI & developer experiments** | [LocalMind](https://github.com/phlppgdfry/LocalMind) · [Foundry lab](https://github.com/phlppgdfry/micro-foundry-lab) · [Git Personality Profiler](https://github.com/phlppgdfry/git-personality-profiler) · [Stack rules](https://github.com/phlppgdfry/stack-rules) |
-| 🧠 **Business analysis** | [Storm Night disruption](https://github.com/phlppgdfry/storm-night-disruption-business-analysis) · [Shipment exceptions](https://github.com/phlppgdfry/shipment-exception-management-business-analysis) · [Short-sea booking analysis](https://github.com/phlppgdfry/shortsea-booking-functional-analysis) · [Business Central implementation](https://github.com/phlppgdfry/business-central-implementation-case) · [Process architecture](https://github.com/phlppgdfry/manufacturing-process-architecture-case) |
+| 🛡 **Security & open source** | [github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence) · [Packaging differential](https://github.com/phlppgdfry/python-packaging-differential) · [Webhook conformance](https://github.com/phlppgdfry/elevenlabs-webhook-conformance) · [Storage Doctor](https://github.com/phlppgdfry/storage-doctor) · [Storage Engineering Lab](https://github.com/phlppgdfry/storage-engineering-lab) |
+| 🚢 **Ports & logistics** | [Where is my delivery?](https://github.com/phlppgdfry/logistics-ai-automation-case-study) · [TOS simulator](https://github.com/phlppgdfry/terminal-operating-system-sim) · [PortOps AI](https://github.com/phlppgdfry/portops-ai) · [HarborVoice AI](https://github.com/phlppgdfry/harborvoice-ai) · [PortFlow](https://github.com/phlppgdfry/portflow-terminal-case-study) · [Vessel ETA tracker](https://github.com/phlppgdfry/vessel-eta-tracker) · [Logistics Master](https://github.com/phlppgdfry/Logistics-Master) |
+| 📊 **Data & analytics** | [Excel Hell](https://github.com/phlppgdfry/excel-hell) · [FinRisk AI](https://github.com/phlppgdfry/finrisk-ai) · [Fabric data platform](https://github.com/phlppgdfry/fabric-lottery-data-platform) · [Harbor Pulse](https://github.com/phlppgdfry/harbor-pulse) · [Sensor data platform](https://github.com/phlppgdfry/environmental-sensor-data-platform) · [Sales & CRM data quality](https://github.com/phlppgdfry/sales-analytics-crm-data-quality-case) |
+| 🏢 **Enterprise & .NET** | [Shipment tracking](https://github.com/phlppgdfry/shipment-tracking-platform) · [Business Central operations](https://github.com/phlppgdfry/business-central-agentic-operations) · [DocuRelay](https://github.com/phlppgdfry/docurelay-field) · [Workwear ERP lab](https://github.com/phlppgdfry/workwear-erp-lab) · [VoltYard](https://github.com/phlppgdfry/VoltYard) · [QuayReady](https://github.com/phlppgdfry/quayready) |
+| 🍎 **Apps** | [ClickTrack](https://github.com/phlppgdfry/ClickTrack) · [MirrorMate](https://github.com/phlppgdfry/MirrorMate-App) · [ReflectBuddy](https://apps.apple.com/us/app/hand-mirror-hd-light-zoom/id6738931920) · [RingSizer](https://apps.apple.com/us/app/ringsizer-ring-size-tool/id6798043494) · [Health intake case study](https://github.com/phlppgdfry/health-intake-pipeline) |
+| 🤖 **AI engineering** | [SkillDraft](https://github.com/phlppgdfry/skills-inference-product-case) · [AI evals & governance](https://github.com/phlppgdfry/enterprise-ai-evals-governance) · [Agentic workflow platform](https://github.com/phlppgdfry/agentic-workflow-platform) · [Azure RAG assistant](https://github.com/phlppgdfry/azure-ai-rag-knowledge-assistant) · [LocalMind](https://github.com/phlppgdfry/LocalMind) · [Stack rules](https://github.com/phlppgdfry/stack-rules) |
+| 🧠 **Business analysis & transformation** | [Storm Night](https://github.com/phlppgdfry/storm-night-disruption-business-analysis) · [Shipment exceptions](https://github.com/phlppgdfry/shipment-exception-management-business-analysis) · [Short-sea booking](https://github.com/phlppgdfry/shortsea-booking-functional-analysis) · [ERP migration programme](https://github.com/phlppgdfry/manufacturing-erp-migration-programme) · [Business Central implementation](https://github.com/phlppgdfry/business-central-implementation-case) · [AI transformation](https://github.com/phlppgdfry/enterprise-ai-transformation) |
+| 🎨 **Product design** | [Studio Noord](https://github.com/phlppgdfry/studio-noord-design-case-study): a Figma product design case across FigJam, Design, Slides and Make, with a [two-minute tour](https://phlppgdfry.github.io/studio-noord-design-case-study/?tour#playground) and a [Figma pitch](https://www.figma.com/slides/tZ9ynsDG41cgBAsAAk4Bjd) |
 
 **[Browse the complete catalog, including labs and archived work →](PROJECTS.md)**
+
+<details>
+<summary><b>🗺 Prefer a map? Explore the harbor</b></summary>
+
+Four districts, one slightly overcommitted builder. **Click a district to enter.**
+
+<a href="INDIE_DEV.md"><img src="assets/district-apps.svg" width="100%" alt="App Dock — explore Mac and iPhone apps and indie development"></a>
+<a href="PROJECTS.md#data-engineering--analytics"><img src="assets/district-data.svg" width="100%" alt="Data Warehouse — explore pipelines and analytics"></a>
+<a href="PROJECTS.md#ai-agents--evaluation"><img src="assets/district-ai.svg" width="100%" alt="AI & Security Lab — explore agents, evaluations and open-source security"></a>
+<a href="PROJECTS.md#ports-logistics--operations"><img src="assets/district-operations.svg" width="100%" alt="Operations Tower — explore ports and operational software"></a>
+
+</details>
+
+<details>
+<summary><b>📦 Published packages & public delivery boards</b></summary>
+
+One working demo, three reusable pieces. **Shipment Desk** connects a SQL-backed API, shared .NET evidence contracts and JavaScript KPI calculations, all public **0.2.0 previews**. [Try the demo](https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/DEMO.md) · [Watch 22 seconds](https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/assets/shipment-desk-walkthrough.mp4) · [Inspect the checks](https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/VERIFICATION.md)
+
+| Published package | Use it for |
+| :--- | :--- |
+| [Shipment Tracking API · Docker](https://github.com/users/phlppgdfry/packages/container/package/shipment-tracking-api) | Run the SQL-backed API with synthetic demo data ([docs](https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/PACKAGE.md)) |
+| [PortOps.Contracts · NuGet](https://github.com/users/phlppgdfry/packages/nuget/package/PortOps.Contracts) | Reuse evidence, bookings, vehicle observations and readiness read models in .NET ([docs](https://github.com/phlppgdfry/portops-ai/blob/main/src/PortOps.Contracts/README.md)) |
+| [Logistics KPI Utils · npm](https://github.com/users/phlppgdfry/packages/npm/package/logistics-kpi-utils) | Calculate dwell time, signed delay and completed-arrival on-time rates ([docs](https://github.com/phlppgdfry/logistics-kpi-utils)) |
+
+The work is planned in public on two boards: [Logistics Operations Roadmap](https://github.com/users/phlppgdfry/projects/6) and [Data Platform Delivery](https://github.com/users/phlppgdfry/projects/7). GitHub's npm and NuGet registries require authentication for installation; both releases also provide downloadable artifacts. Examples use synthetic data. [Uitleg in het Nederlands →](PROJECTS_AND_PACKAGES_NL.md)
+
+<a href="https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/DEMO.md"><img src="https://raw.githubusercontent.com/phlppgdfry/shipment-tracking-platform/master/docs/assets/shipment-desk-desktop.png" width="900" alt="Actual Shipment Desk baseline: synthetic records, real API, SQL persistence, source evidence and package-powered KPIs"></a>
+
+</details>
 
 ## The toolbox
 
@@ -264,14 +310,16 @@ Pick a lane. There are operational tools, native apps, enterprise workflows and 
 <img src="https://img.shields.io/badge/React-163448?style=flat-square&logo=react&logoColor=55ddec" alt="React">
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 <img src="https://img.shields.io/badge/Azure-163448?style=flat-square" alt="Azure">
+<img src="https://img.shields.io/badge/CodeQL-163448?style=flat-square&logo=github&logoColor=white" alt="CodeQL">
 </p>
 
 | Work | Tools in context |
 | :--- | :--- |
-| Native apps | SwiftUI, AVFoundation and StoreKit in [MirrorMate](https://github.com/phlppgdfry/MirrorMate-App) |
+| Security research | GitHub Advisory Database, OSV ranges, registry tarballs, git ancestry and CodeQL in [github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence) |
+| Native apps | SwiftUI, AVFoundation and StoreKit in [MirrorMate](https://github.com/phlppgdfry/MirrorMate-App) and two iPhone apps in the App Store |
 | APIs & mobile workflows | ASP.NET Core, MAUI and SQLite in [DocuRelay](https://github.com/phlppgdfry/docurelay-field) |
-| Data & reporting | Python, pandas, SQL and Plotly in [Sales Analytics](https://github.com/phlppgdfry/python-data-analytics-project) |
-| Operational interfaces | TypeScript dashboards and KPI design in [PortPulse](https://github.com/phlppgdfry/portpulse) |
+| Data & migration | Python, rules as data and reconciliation in [Excel Hell](https://github.com/phlppgdfry/excel-hell); pandas, SQL and Plotly in [Sales Analytics](https://github.com/phlppgdfry/python-data-analytics-project) |
+| Voice & agents | ElevenLabs agents, tool contracts and evaluation in [HarborVoice AI](https://github.com/phlppgdfry/harborvoice-ai); Copilot Studio and Power Automate in [Where is my delivery?](https://github.com/phlppgdfry/logistics-ai-automation-case-study) |
 | Business analysis | Process maps, requirements, user stories and prioritisation in [the BA portfolio](BA_PROFILE.md) |
 
 **[See the tools I use every day →](https://github.com/stars/phlppgdfry/lists/my-stack)** · The rest of my stars are sorted into [themed lists](https://github.com/phlppgdfry?tab=stars), from port tech to Swift.
@@ -285,9 +333,11 @@ Mobile: SwiftUI, SwiftData, StoreKit 2, WidgetKit, .NET MAUI and Jetpack Compose
 
 Enterprise: Java with Jakarta EE on WildFly, Oracle and SQL Server, Azure Service Bus, Business Central (AL) and EDI.
 
-Data: PostgreSQL, Supabase, pandas, scikit-learn, Jupyter, dbt, Streamlit, Power BI with DAX, Excel and Power Query.
+Data: PostgreSQL, Supabase, DuckDB, pandas, scikit-learn, Jupyter, dbt, Streamlit, Power BI with DAX, Excel and Power Query.
 
-AI: Claude, OpenAI, Ollama, Azure AI Foundry, the Vercel AI SDK, LangChain and Firecrawl.
+AI: Claude, OpenAI, Ollama, Azure AI Foundry, ElevenLabs, the Vercel AI SDK, LangChain and Firecrawl.
+
+Security: CodeQL, Dependabot, secret scanning, the GitHub Advisory Database and OSV.
 
 Delivery: GitHub Actions, Docker, Azure Container Apps with Bicep, Vercel, Playwright, pytest, xUnit, k6, Grafana and OpenTelemetry.
 
@@ -306,75 +356,49 @@ I'm interested in the details that make a tool usable: what happens offline, whe
 <p align="center"><img src="assets/harbor.gif" width="100%" alt="Animated crane shipping ideas, data and apps"></p>
 <p align="center"><sub>Shipping software: now with a literal shipping department.</sub></p>
 
-## Side quest of the month
+**Things I learned the hard way**
 
-**September 2026 · Git Personality Profiler 🧬**
-
-What happens when commit history gets a cyberpunk identity crisis? A Python tool that explores commit patterns, vocabulary and playful developer archetypes.
-
-<img src="assets/radar.gif" width="460" alt="Side-quest radar finding the next interesting experiment">
-
-**Try this:** run it against one of your own repositories and inspect the report. The archetypes are entertainment, not a scientific personality assessment.
-
-```bash
-git clone https://github.com/phlppgdfry/git-personality-profiler.git
-cd git-personality-profiler
-python3 profiler.py /path/to/your/repository
-```
-
-[Explore the side quest →](https://github.com/phlppgdfry/git-personality-profiler) · [Installation notes →](https://github.com/phlppgdfry/git-personality-profiler#-installation)
-
-## Things I learned the hard way
-
+- **An advisory range is a claim, not a fact.** The published package gets the final word, so unpack it.
 - **An ORM expression still has to become valid SQL.** DocuRelay's enum `ToString()` translation needed to become a query parameter.
 - **A feature in source is not a feature in the download.** ClickTrack's release status must follow the actual distributed artifact.
-- **“Ready” needs a definition.** PortOps separates pickup readiness, loading readiness and conflicting observations.
-- **A demo needs an honest data story.** The Fabric build starts with explicitly synthetic events and a visible implementation plan.
+- **"Ready" needs a definition.** PortOps separates pickup readiness, loading readiness and conflicting observations.
+- **Totals that match can still be wrong.** Excel Hell's reconciliation refuses to sign off until the owners have answered.
 
 [Read the engineering notes and their evidence →](BUILD_NOTES.md)
 
-<p align="center"><img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="310" alt="Animated coding scene"><br><sub><b>Several repositories later.</b></sub></p>
-
-## Museum of questionable decisions
+<details>
+<summary><b>🏛 Museum of questionable decisions</b></summary>
 
 <details>
-<summary><b>🐛 Exhibit 01 — “Surely SQLite speaks ToString.”</b></summary>
+<summary><b>🐛 Exhibit 01 — "Surely SQLite speaks ToString."</b></summary>
 
 It did not. A DocuRelay query translated an enum conversion into a SQLite function that did not exist. The fix passed the enum value as a parameter, followed by a fresh Android runtime check.
 
 <img src="assets/query-plot-twist.gif" width="600" alt="Illustrated debugging loop: unsupported SQLite function becomes a query parameter">
 
-**Souvenir:** inspect the generated query before questioning reality.
-
-[The documented bug and validation](https://github.com/phlppgdfry/docurelay-field/blob/main/docs/runtime-validation.md)
+**Souvenir:** inspect the generated query before questioning reality. [The documented bug and validation](https://github.com/phlppgdfry/docurelay-field/blob/main/docs/runtime-validation.md)
 
 </details>
 
 <details>
-<summary><b>📦 Exhibit 02 — “It works in the source code.”</b></summary>
+<summary><b>📦 Exhibit 02 — "It works in the source code."</b></summary>
 
 A useful sentence for developers. Less useful to the person downloading a ZIP. ClickTrack's public release and newer license-key implementation need distinct status labels until the new archive is ready.
 
 <img src="assets/release-checklist.gif" width="600" alt="Illustrated release sequence: build, sign, notarize, release">
 
-**Souvenir:** the ZIP gets the final vote.
-
-[The release notes](https://github.com/phlppgdfry/ClickTrack/releases/tag/v1.0.2)
+**Souvenir:** the ZIP gets the final vote. [The release notes](https://github.com/phlppgdfry/ClickTrack/releases/tag/v1.0.2)
 
 </details>
 
 <details>
-<summary><b>🧭 Exhibit 03 — “Let's just add one ready flag.”</b></summary>
+<summary><b>🧭 Exhibit 03 — "Let's just add one ready flag."</b></summary>
 
 Pickup-ready and loading-ready are different questions. Add stale observations and conflicting records, and a single green badge starts doing a suspicious amount of work.
 
-**Souvenir:** a small Boolean can conceal a large business process.
-
-[The PortOps readiness model](https://github.com/phlppgdfry/portops-ai)
+**Souvenir:** a small Boolean can conceal a large business process. [The PortOps readiness model](https://github.com/phlppgdfry/portops-ai)
 
 </details>
-
-<sub>Playful captions around documented engineering issues and design trade-offs. Animations are illustrations, not recordings.</sub>
 
 <details>
 <summary><b>🍿 Bonus exhibits — scope creep & the production gremlin</b></summary>
@@ -383,19 +407,40 @@ Pickup-ready and loading-ready are different questions. Add stale observations a
 
 <img src="assets/production-surprise.gif" width="600" alt="Fictional developer joke: local checks pass, then a bug appears in production and requests a sea view">
 
-<sub>Developer comedy. These are original illustrations, not incident reports.</sub>
+</details>
+
+<sub>Playful captions around documented engineering issues and design trade-offs. Animations are original illustrations, not recordings or incident reports.</sub>
 
 </details>
 
+## Side quest
+
+<!-- reviewed: 2026-12-01 · Side quest -->
+
+<img src="assets/virtual-universe-26.gif" align="right" width="200" alt="Animated GitHub Virtual Universe '26 completion badge: a handheld console with the Octocat that reads 'Congratulations! @phlppgdfry — You finished Virtual Universe '26'">
+
+**December 2026 · GitHub Virtual Universe '26 ✅**
+
+I finished GitHub's [Virtual Universe '26](https://github.com/octodemo/virtual-universe-26), a set of hands-on cookbooks in three tracks: the modern GitHub experience (stacked pull requests, images on issues from the terminal, maintainer controls), agentic software development with GitHub Copilot, and the Universe keynote highlights.
+
+The badge on the right is the one GitHub hands out at the finish line. It is animated, which is more than can be said for most certificates.
+
+**Try this:** open the cookbooks in a Codespace and build your first Copilot automation.
+
+<sub>Previous side quest: [Git Personality Profiler](https://github.com/phlppgdfry/git-personality-profiler) (September 2026), commit history with a cyberpunk identity crisis.</sub>
+
+<br clear="right">
+
 ## Milestones
 
-A few concrete checkpoints from the public build log:
+<!-- reviewed: 2026-12-01 · Milestones -->
 
-- **12 October 2026:** three packages published, then connected in Shipment Desk at 0.2.0. [Demo](https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/DEMO.md) · [Releases](https://github.com/phlppgdfry/logistics-kpi-utils/releases)
-- **12 October 2026:** Yard Pulse v1.0.0, a Power Apps yard heatmap with a live demo. [Release](https://github.com/phlppgdfry/pcf-yard-pulse/releases/tag/v1.0.0)
-- **13 October 2026:** the logistics AI mailbox design passes a 48-email evaluation set in CI with zero harmful replies. [Case](https://github.com/phlppgdfry/logistics-ai-automation-case-study)
+- **1 December 2026:** three GitHub Advisory Database corrections merged, credited as analyst. [Census](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/research/stale-range-census.md)
+- **18 November 2026:** first merged pull request to an ElevenLabs SDK. [elevenlabs-js#484](https://github.com/elevenlabs/elevenlabs-js/pull/484)
+- **16 November 2026:** first merged upstream bug fix, in Supabase Storage. [supabase/storage#1616](https://github.com/supabase/storage/pull/1616)
+- **5 November 2026:** Excel Hell v1.0.0, a migration-cleansing pipeline that refuses to sign off. [Release](https://github.com/phlppgdfry/excel-hell/releases/tag/v1.0.0)
 
-Earlier: ClickTrack v1.0.2 (June), the DocuRelay Android runtime check (July) and PortOps action proposals (September).
+Earlier: the terminal operations simulator (October), the AI mailbox design passing 48/48 in CI (October), three packages working together in Shipment Desk (October), ClickTrack v1.0.2 (June).
 
 [Open the milestone log →](MILESTONES.md)
 
@@ -404,35 +449,34 @@ Earlier: ClickTrack v1.0.2 (June), the DocuRelay Android runtime check (July) an
 <!-- ACTIVITY:START -->
 ![Ways to explore the portfolio](assets/activity.svg)
 
-**Try the featured work:** [ClickTrack](https://github.com/phlppgdfry/ClickTrack/releases) · [MirrorMate](https://apps.apple.com/us/app/mirrormate-menubar-mirror/id6752225278) · [Terminal Operations Simulator](https://phlppgdfry.github.io/terminal-operating-system-sim/) · [DocuRelay Android walkthrough](https://github.com/phlppgdfry/docurelay-field/blob/main/docs/assets/android-runtime-postfix-demo.gif)
+**Try the featured work:** [ClickTrack](https://github.com/phlppgdfry/ClickTrack/releases) · [MirrorMate](https://apps.apple.com/us/app/mirrormate-menubar-mirror/id6752225278) · [ReflectBuddy](https://apps.apple.com/us/app/hand-mirror-hd-light-zoom/id6738931920) · [RingSizer](https://apps.apple.com/us/app/ringsizer-ring-size-tool/id6798043494) · [Terminal Operations Simulator](https://phlppgdfry.github.io/terminal-operating-system-sim/?tour) · [Excel Hell](https://phlppgdfry.github.io/excel-hell/) · [Where is my delivery?](https://phlppgdfry.github.io/logistics-ai-automation-case-study/demo/?tour) · [Storm Night war room](https://phlppgdfry.github.io/storm-night-disruption-business-analysis/war-room/?tour) · [HarborVoice workspace](https://phlppgdfry.github.io/harborvoice-ai/app.html) · [DocuRelay Android walkthrough](https://github.com/phlppgdfry/docurelay-field/blob/main/docs/assets/android-runtime-postfix-demo.gif) · [Shipment Desk in 22 seconds](https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/assets/shipment-desk-walkthrough.mp4) · [Storage Doctor catching a regression](https://phlppgdfry.github.io/storage-doctor/)
 
 **Recently pushed repositories**
 
 | Repository | Latest push (UTC) |
 | :--- | :--- |
-| [Logistics-Master](https://github.com/phlppgdfry/Logistics-Master) | 2026-11-30 |
-| [github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence) | 2026-11-30 |
-| [docurelay-field](https://github.com/phlppgdfry/docurelay-field) | 2026-11-30 |
-| [buffer-ai-content-operations](https://github.com/phlppgdfry/buffer-ai-content-operations) | 2026-11-30 |
-| [ai-money-playbook](https://github.com/phlppgdfry/ai-money-playbook) | 2026-11-29 |
+| [github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence) | 2026-12-01 |
+| [accessflow-dotnet](https://github.com/phlppgdfry/accessflow-dotnet) | 2026-12-01 |
+| [make-enterprise-showcase](https://github.com/phlppgdfry/make-enterprise-showcase) | 2026-12-01 |
+| [real-estate-automation-workbench](https://github.com/phlppgdfry/real-estate-automation-workbench) | 2026-12-01 |
+| [standard-webhooks-vectors](https://github.com/phlppgdfry/standard-webhooks-vectors) | 2026-12-01 |
 
 **Latest releases from the release watchlist**
 
+- [Excel Hell · v1.0.0](https://github.com/phlppgdfry/excel-hell/releases/tag/v1.0.0) — 2026-11-05
+- [Storage Doctor · v0.3.0](https://github.com/phlppgdfry/storage-doctor/releases/tag/v0.3.0) — 2026-10-31
+- [Yard Pulse · v1.0.0](https://github.com/phlppgdfry/pcf-yard-pulse/releases/tag/v1.0.0) — 2026-10-12
 - [Shipment Tracking · package-v0.2.0](https://github.com/phlppgdfry/shipment-tracking-platform/releases/tag/package-v0.2.0) (preview) — 2026-10-12
 - [Logistics KPI Utils · v0.2.0](https://github.com/phlppgdfry/logistics-kpi-utils/releases/tag/v0.2.0) (preview) — 2026-10-12
-- [PortOps · contracts-v0.2.0](https://github.com/phlppgdfry/portops-ai/releases/tag/contracts-v0.2.0) (preview) — 2026-10-12
-- [ClickTrack · v1.0.2](https://github.com/phlppgdfry/ClickTrack/releases/tag/v1.0.2) — 2026-06-07
 
-<sub>Snapshot: 2026-11-30 UTC · Public, owned, non-fork repositories; profile repository excluded. Release watchlist: ClickTrack, MirrorMate, DocuRelay, PortOps, Logistics Master, Shipment Tracking and Logistics KPI Utils. Preview marks a GitHub pre-release.</sub>
+<sub>Snapshot: 2026-12-01 UTC · Public, owned, non-fork repositories; profile repository excluded. Release watchlist: ClickTrack, Excel Hell, Storage Doctor, Yard Pulse, PortOps, Shipment Tracking and Logistics KPI Utils. Preview marks a GitHub pre-release.</sub>
 <!-- ACTIVITY:END -->
 
-<sub>Generated from public GitHub data. Repository activity reflects code pushes; releases link to their original notes.</sub>
+<sub>Generated daily from public GitHub data. Repository activity reflects code pushes; releases link to their original notes.</sub>
 
 ## Off duty
 
-**Golf, kitesurfing, chess, and a healthy respect for the North Sea wind forecast.** Originally from Bruges, now based in Knokke-Heist. Dutch, French and English.
-
-<p align="center"><img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="360" alt="Animated developer at a desk"><br><sub>Meanwhile, the wind forecast has opened another tab.</sub></p>
+**Golf, kitesurfing, chess, and a healthy respect for the wind forecast.** Based in Flanders, Belgium. Dutch (native), English (professional) and some French.
 
 <details>
 <summary><b>Bonus: the unofficial operating manual</b></summary>
@@ -441,6 +485,7 @@ Earlier: ClickTrack v1.0.2 (June), the DocuRelay Android runtime check (July) an
 A small idea       → a note
 An interesting bug → a late evening
 A messy workflow   → a prototype
+A wrong advisory   → a pull request
 A windy day        → check the forecast
 One more feature   → famous last words
 ```
@@ -451,9 +496,9 @@ One more feature   → famous last words
 
 ## Let's build something useful
 
-Interested in **operational software, data products, native apps or turning a business problem into a working prototype**? I'd enjoy comparing notes.
+Interested in **operational software, data products, native apps, open-source security or turning a business problem into a working prototype**? I'd enjoy comparing notes.
 
-**[Website](https://philippegodfroy.com) · [LinkedIn](https://linkedin.com/in/philippe-godfroy) · [Email](mailto:philippe.godfroy@hotmail.com)**
+**[Website](https://philippegodfroy.com) · [LinkedIn](https://linkedin.com/in/philippe-godfroy) · [dev.to](https://dev.to/phlppgdfry) · [Email](mailto:philippe.godfroy@hotmail.com)**
 
-<p align="center"><img src="assets/coast.gif" width="100%" alt="Animated North Sea waves and a kite"></p>
-<p align="center"><sub>Built on the Belgian coast. Usually with a terminal open.</sub></p>
+<p align="center"><img src="assets/coast.gif" width="100%" alt="Animated waves and a kite"></p>
+<p align="center"><sub>Built in Flanders, Belgium. Usually with a terminal open.</sub></p>

@@ -105,6 +105,7 @@ Tools and technologies from my projects. This is a toolbox, not a proficiency ra
 [![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square)](https://github.com/phlppgdfry/belgium-pulse)
 [![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)](https://github.com/phlppgdfry/belgium-pulse)
 [![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)](https://github.com/phlppgdfry/cargo-dwell-time-analysis)
+[![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=white)](https://github.com/phlppgdfry/fabric-lottery-data-platform)
 
 ### AI and Automation
 ![Claude](https://img.shields.io/badge/Claude-191919?style=flat-square&logo=claude&logoColor=white)
@@ -114,6 +115,7 @@ Tools and technologies from my projects. This is a toolbox, not a proficiency ra
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 [![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=flat-square)](https://github.com/phlppgdfry/digital-transformation-analyst-portfolio)
 [![Firecrawl](https://img.shields.io/badge/Firecrawl-F97316?style=flat-square)](https://github.com/phlppgdfry/Logistics-Master)
+[![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white)](https://github.com/phlppgdfry/harborvoice-ai)
 
 ### Cloud and Infrastructure
 [![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)](https://github.com/phlppgdfry/business-central-agentic-operations)
@@ -147,6 +149,12 @@ Tools and technologies from my projects. This is a toolbox, not a proficiency ra
 [![pre-commit](https://img.shields.io/badge/pre--commit-FAB040?style=flat-square&logo=precommit&logoColor=black)](https://github.com/phlppgdfry/environmental-sensor-data-platform)
 [![gitleaks](https://img.shields.io/badge/gitleaks-CB2431?style=flat-square)](https://github.com/phlppgdfry/harbor-pulse)
 [![Codecov](https://img.shields.io/badge/Codecov-F01F7A?style=flat-square&logo=codecov&logoColor=white)](https://github.com/phlppgdfry/hr-analytics-segmentation)
+
+### Security
+[![CodeQL](https://img.shields.io/badge/CodeQL-2F3A45?style=flat-square&logo=github&logoColor=white)](https://github.com/phlppgdfry/github-security-intelligence)
+[![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=flat-square&logo=dependabot&logoColor=white)](https://github.com/phlppgdfry/github-security-intelligence)
+[![GitHub Advisory Database](https://img.shields.io/badge/GitHub_Advisory_Database-163448?style=flat-square&logo=github&logoColor=white)](https://github.com/phlppgdfry/github-security-intelligence)
+[![OSV](https://img.shields.io/badge/OSV-4285F4?style=flat-square)](https://github.com/phlppgdfry/github-security-intelligence)
 
 ### Observability
 [![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)](https://github.com/phlppgdfry/grafana-observability-lab)

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210" role="img" aria-label="Advisory corrections">
+<rect width="960" height="210" rx="16" fill="#0b1119"/><path d="M654 20V185" stroke="#26384a"/>
+<text x="30" y="38" font-size="14" font-family="monospace" fill="#ff8f8f">01 / OPEN-SOURCE SECURITY RESEARCH</text>
+<text x="30" y="96" font-size="43" font-weight="bold" font-family="Arial,sans-serif" fill="#edf4fa">Advisory corrections</text>
+<text x="32" y="135" font-size="19" font-family="Arial,sans-serif" fill="#a2b2c4">The advisory says safe. The code disagrees.</text>
+<text x="32" y="176" font-size="13" font-family="monospace" fill="#ff8f8f">PHLPPGDFRY / SELECTED WORK</text>
+<path d="M793 28L862 52V104C862 141 832 168 793 182C754 168 724 141 724 104V52Z" fill="#131f2c" stroke="#ff8f8f" stroke-width="3"/><path d="M764 104L786 126L826 82" fill="none" stroke="#ff8f8f" stroke-width="6"/><text x="700" y="200" font-family="monospace" font-size="12" fill="#a2b2c4">range ≠ code → fix</text></svg>

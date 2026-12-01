@@ -35,3 +35,9 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'docs: refresh public profile activity'
           git push
+      - name: Check editorial freshness and catalog coverage
+        # Runs after the commit so a stale section never blocks the activity refresh.
+        # A failure here is a reminder: update the dated sections or add the new repository to PROJECTS.md.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/check_freshness.py --catalog

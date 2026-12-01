@@ -634,6 +634,13 @@
      "color": "217346",
      "detect": "\\.xlsx$",
      "repo": "cargo-dwell-time-analysis"
+    },
+    {
+     "name": "DuckDB",
+     "color": "FFF000",
+     "logo": "duckdb",
+     "detect": "duckdb",
+     "repo": "fabric-lottery-data-platform"
     }
    ]
   },
@@ -680,6 +687,13 @@
      "color": "F97316",
      "detect": "firecrawl",
      "repo": "Logistics-Master"
+    },
+    {
+     "name": "ElevenLabs",
+     "color": "000000",
+     "logo": "elevenlabs",
+     "detect": "elevenlabs",
+     "repo": "harborvoice-ai"
     }
    ]
   },
@@ -884,6 +898,36 @@
      "logo": "codecov",
      "detect": "(?i)codecov",
      "repo": "hr-analytics-segmentation"
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "tools": [
+    {
+     "name": "CodeQL",
+     "color": "2F3A45",
+     "logo": "github",
+     "detect": "codeql",
+     "repo": "github-security-intelligence"
+    },
+    {
+     "name": "Dependabot",
+     "color": "025E8C",
+     "logo": "dependabot",
+     "detect": "dependabot",
+     "repo": "github-security-intelligence"
+    },
+    {
+     "name": "GitHub Advisory Database",
+     "color": "163448",
+     "logo": "github",
+     "repo": "github-security-intelligence"
+    },
+    {
+     "name": "OSV",
+     "color": "4285F4",
+     "repo": "github-security-intelligence"
     }
    ]
   },

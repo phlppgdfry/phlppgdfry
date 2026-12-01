@@ -4,18 +4,17 @@
 
 ## Hey, I'm Philippe. Or Kippie. 👋
 
-Originally from **Bruges**, now based in **Knokke-Heist** on the Belgian coast. I like building things, understanding how they work, and occasionally remembering that there is an entire world outside a terminal window.
+Based in **Flanders, Belgium**. I like building things, understanding how they work, and occasionally remembering that there is an entire world outside a terminal window.
 
 This is where the golf, kitesurfing and chess live.
 
-## The coast 🌊
+## Home base 🌊
 
-Bruges means canals, old streets and architecture. Knokke-Heist means dunes, wind and the North Sea. I have a particular appreciation for the off-season: quieter beaches, more space and a very different pace.
+Flanders: old towns, flat polders, a lot of wind and the sea never far away. I have a particular appreciation for the off-season: quieter beaches, more space and a very different pace.
 
 ```text
-origin       Bruges / West Flanders
-home base    Knokke-Heist / Belgian coast
-background   North Sea
+home base    Flanders, Belgium
+weather      mostly wind
 open tabs    probably too many
 ```
 
@@ -27,7 +26,7 @@ The long-term ambition: keep getting better. Preferably with fewer arguments wit
 
 ## Kitesurfing 🪁
 
-When the wind and conditions line up, the North Sea is an excellent reason to close the laptop. Wind and water require attention in a way that makes the backlog feel pleasantly irrelevant.
+When the wind and conditions line up, the sea is an excellent reason to close the laptop. Wind and water require attention in a way that makes the backlog feel pleasantly irrelevant.
 
 > The only dashboard that matters for a moment is the wind forecast.
 
@@ -71,10 +70,10 @@ A few interests from the reading and watching shelf:
 
 ## Say hi
 
-Golf, the coast, chess, building small apps or an interesting idea: happy to talk. For the work side, head to the [professional profile](PROFESSIONAL.md).
+Golf, kitesurfing, chess, building small apps or an interesting idea: happy to talk. For the work side, head to the [professional profile](PROFESSIONAL.md).
 
 ---
 
 **[Website](https://philippegodfroy.com) · [LinkedIn](https://linkedin.com/in/philippe-godfroy) · [Email](mailto:philippe.godfroy@hotmail.com)**
 
-<img src="assets/coast.gif" width="100%" alt="Animated North Sea waves">
+<img src="assets/coast.gif" width="100%" alt="Animated waves and a kite">
