@@ -2,7 +2,7 @@
 
 [← Profile](README.md) · [Milestones](MILESTONES.md) · [Professional](PROFESSIONAL.md)
 
-Four engineering lessons, linked to the work that prompted them. The “next time” notes below are design takeaways from that evidence.
+Six engineering lessons, linked to the work that prompted them. The “next time” notes below are design takeaways from that evidence.
 
 ## 01 — Offline is a workflow
 
@@ -48,15 +48,39 @@ A vehicle can be discharged without being ready for pickup. Loading readiness is
 
 A data platform is easier to understand when its raw inputs, transformations and business outputs are distinct. This learning build uses synthetic lottery-style events and a Bronze/Silver/Gold architecture.
 
-**The design choice:** publish the architecture and staged build plan while identifying the repository as an early scaffold. The plan describes the destination; it is not proof that every layer is already complete.
+**The design choice:** publish the architecture and staged build plan, and label honestly what runs today. The Bronze → Silver → Gold pipeline now runs locally on DuckDB with injected faults (0%, 1% and 5%), rejects with reasons, tests and CI. Fabric pipelines, PySpark notebooks, Power BI and dbt are still the plan, not the build.
 
 **Next time:** show the data contract, quality checks and lineage alongside the diagram as the implementation develops.
 
 [Architecture, synthetic data and current scope](https://github.com/phlppgdfry/fabric-lottery-data-platform)
 
+## 05 — An advisory range is a claim, not a fact
+
+**Project:** [github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence)
+
+A reviewed GitHub advisory stores its affected versions twice: the machine range that Dependabot reads, and the *Affected versions* string the advisory page shows. When the displayed range stops too early, a person reading the page is told a vulnerable release is safe.
+
+**The design choice:** the tool only produces leads. Each one is checked against git tags, the fix commit and the published package before a correction is submitted. Two early leads could only be confirmed by unpacking the npm tarball and diffing the vulnerable function. Three corrections were merged on 1 December 2026, with analyst credit.
+
+**Next time:** correct a wrong field instead of removing it. The package maintainer asked for exactly that on the first round, and every later correction follows it.
+
+[The census: 9,228 entries → 60 confirmed by the code](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/research/stale-range-census.md)
+
+## 06 — Totals that match can still be wrong
+
+**Project:** [Excel Hell](https://github.com/phlppgdfry/excel-hell)
+
+In a data migration, a cleansing script that repairs everything it touches will also "repair" values only the business can confirm.
+
+**The design choice:** every rule is data with an action, an owner and a rationale. What a machine may not decide goes to the owner as a decision sheet, and the final reconciliation fails on purpose while the totals still disagree. CI fails if the engine reads the planted ground truth it is measured against.
+
+**Next time:** agree on the owners before writing the first rule. The rules are easy; the routing is the work.
+
+[Walk the descent](https://phlppgdfry.github.io/excel-hell/) · [Audit report](https://phlppgdfry.github.io/excel-hell/audit-report.html)
+
 ---
 
-[Back to the museum](README.md#museum-of-questionable-decisions) · [Browse all projects](PROJECTS.md)
+[Back to the museum](README.md#how-i-build) · [Browse all projects](PROJECTS.md)
 
 ## Connected packages and a real operational desk
 

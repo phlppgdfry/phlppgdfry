@@ -4,7 +4,7 @@
 
 ## Small apps, surprisingly many decisions 🍎
 
-I'm Philippe, a self-taught developer based on the Belgian coast. I enjoy taking a focused idea through the whole product journey: interface, implementation, testing, packaging, documentation and distribution.
+I'm Philippe, a self-taught developer based in Flanders, Belgium. I enjoy taking a focused idea through the whole product journey: interface, implementation, testing, packaging, documentation and distribution.
 
 The interesting part is often the last ten percent: the keyboard shortcut that feels right, the permissions screen that makes sense, the download that works, or the setting a user can actually find.
 
@@ -110,4 +110,4 @@ I'd enjoy talking about useful Mac apps, native interfaces, local-first tools, o
 
 **[Website](https://philippegodfroy.com) · [LinkedIn](https://linkedin.com/in/philippe-godfroy) · [Email](mailto:philippe.godfroy@hotmail.com)**
 
-<img src="assets/coast.gif" width="100%" alt="Animated North Sea waves">
+<img src="assets/coast.gif" width="100%" alt="Animated waves and a kite">

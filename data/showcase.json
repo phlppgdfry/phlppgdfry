@@ -1,6 +1,14 @@
 [
   {"name":"ClickTrack","kind":"app","repository":"ClickTrack","url":"https://github.com/phlppgdfry/ClickTrack/releases"},
   {"name":"MirrorMate","kind":"app","repository":"MirrorMate-App","url":"https://apps.apple.com/us/app/mirrormate-menubar-mirror/id6752225278"},
-  {"name":"Terminal Operations Simulator","kind":"browser_demo","repository":"terminal-operating-system-sim","url":"https://phlppgdfry.github.io/terminal-operating-system-sim/"},
-  {"name":"DocuRelay Android walkthrough","kind":"recorded_workflow","repository":"docurelay-field","url":"https://github.com/phlppgdfry/docurelay-field/blob/main/docs/assets/android-runtime-postfix-demo.gif"}
+  {"name":"ReflectBuddy","kind":"app","repository":"","url":"https://apps.apple.com/us/app/hand-mirror-hd-light-zoom/id6738931920"},
+  {"name":"RingSizer","kind":"app","repository":"","url":"https://apps.apple.com/us/app/ringsizer-ring-size-tool/id6798043494"},
+  {"name":"Terminal Operations Simulator","kind":"browser_demo","repository":"terminal-operating-system-sim","url":"https://phlppgdfry.github.io/terminal-operating-system-sim/?tour"},
+  {"name":"Excel Hell","kind":"browser_demo","repository":"excel-hell","url":"https://phlppgdfry.github.io/excel-hell/"},
+  {"name":"Where is my delivery?","kind":"browser_demo","repository":"logistics-ai-automation-case-study","url":"https://phlppgdfry.github.io/logistics-ai-automation-case-study/demo/?tour"},
+  {"name":"Storm Night war room","kind":"browser_demo","repository":"storm-night-disruption-business-analysis","url":"https://phlppgdfry.github.io/storm-night-disruption-business-analysis/war-room/?tour"},
+  {"name":"HarborVoice workspace","kind":"browser_demo","repository":"harborvoice-ai","url":"https://phlppgdfry.github.io/harborvoice-ai/app.html"},
+  {"name":"DocuRelay Android walkthrough","kind":"recorded_workflow","repository":"docurelay-field","url":"https://github.com/phlppgdfry/docurelay-field/blob/main/docs/assets/android-runtime-postfix-demo.gif"},
+  {"name":"Shipment Desk in 22 seconds","kind":"recorded_workflow","repository":"shipment-tracking-platform","url":"https://github.com/phlppgdfry/shipment-tracking-platform/blob/master/docs/assets/shipment-desk-walkthrough.mp4"},
+  {"name":"Storage Doctor catching a regression","kind":"recorded_workflow","repository":"storage-doctor","url":"https://phlppgdfry.github.io/storage-doctor/"}
 ]

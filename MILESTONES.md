@@ -4,6 +4,8 @@
 
 These are dated releases, commits and documented validation events. Dates describe the linked public evidence, not an assumed project start or first-ever achievement.
 
+<!-- reviewed: 2026-12-01 · Milestone log -->
+
 ## 7 June 2026 — A public Mac download
 
 **ClickTrack v1.0.2** was published as the notarized legacy Pro build. The release distinguishes it from the newer license-key implementation.
@@ -58,6 +60,48 @@ The logistics AI and automation case compares a naive agent with a guarded desig
 
 [Case](https://github.com/phlppgdfry/logistics-ai-automation-case-study) · [2-minute demo](https://phlppgdfry.github.io/logistics-ai-automation-case-study/demo/?tour)
 
+## 22 October 2026 — A terminal-event contract you can run
+
+PortFlow gained an executable gate → yard → hold → departure scenario, runnable with one Python command. Fourteen new acceptance tests cover ordering, holds and replay; all 52 PortFlow tests and CI checks pass.
+
+[Event contract](https://github.com/phlppgdfry/portflow-terminal-case-study/blob/main/integrations/terminal-event-contract.md) · [CI run](https://github.com/phlppgdfry/portflow-terminal-case-study/actions/runs/39774929932)
+
+## 27 October 2026 — A container terminal in the browser
+
+The terminal operations simulator was rebuilt around a deterministic engine: vessels, yard, gate and the UN/EDIFACT messages each move produces, with a strategy comparison over the same 72 hours.
+
+[Open the simulator](https://phlppgdfry.github.io/terminal-operating-system-sim/?tour) · [Repository](https://github.com/phlppgdfry/terminal-operating-system-sim)
+
+## 31 October 2026 — Storage Doctor v0.3.0
+
+A local-first CLI for Supabase REST, S3 and TUS: ten bounded checks, baseline comparison and a verifiable reproduction bundle.
+
+[Release](https://github.com/phlppgdfry/storage-doctor/releases/tag/v0.3.0) · [Showcase](https://phlppgdfry.github.io/storage-doctor/)
+
+## 5 November 2026 — Excel Hell v1.0.0
+
+A legacy master-data cleansing pipeline for an ERP migration: rules as data, decision sheets per owner, measured detection and a reconciliation that refuses to sign off.
+
+[Release](https://github.com/phlppgdfry/excel-hell/releases/tag/v1.0.0) · [Walk the descent](https://phlppgdfry.github.io/excel-hell/)
+
+## 16 November 2026 — First merged upstream bug fix
+
+Supabase Storage now honours upload cancellation signals. The bug was reproduced and pinned down in a separate lab before the pull request.
+
+[supabase/storage#1616](https://github.com/supabase/storage/pull/1616) · [Storage Engineering Lab](https://github.com/phlppgdfry/storage-engineering-lab)
+
+## 18 November 2026 — First merged ElevenLabs SDK pull request
+
+Documentation and tests showing how to contract-test agent tools offline, merged by an ElevenLabs maintainer.
+
+[elevenlabs-js#484](https://github.com/elevenlabs/elevenlabs-js/pull/484)
+
+## 1 December 2026 — Three advisory corrections merged
+
+GitHub merged three corrections to the *Affected versions* of reviewed advisories (Seroval, Snipe-IT, music-metadata) and credits me as analyst on each. The same day, a census of the whole database found 60 more stale displayed ranges confirmed by the code; the four criticals are submitted.
+
+[GHSA-p6vx-979v-rg4c](https://github.com/advisories/GHSA-p6vx-979v-rg4c) · [GHSA-fc33-6w3q-538h](https://github.com/advisories/GHSA-fc33-6w3q-538h) · [GHSA-53v6-4h7p-p4gj](https://github.com/advisories/GHSA-53v6-4h7p-p4gj) · [Census](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/research/stale-range-census.md)
+
 ## What belongs here next?
 
-A real-model evaluation, a validated device build, a published app update, or a completed data pipeline — once there is a release, test report or other evidence to link.
+A merged code fix in a second ecosystem, a real-mailbox run of the AI case, a published app update, or the Fabric stage of the data platform — once there is a release, test report or other evidence to link.

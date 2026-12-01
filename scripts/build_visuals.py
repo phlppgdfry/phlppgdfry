@@ -95,7 +95,7 @@ def radar():
 def coast():
     frames=[]
     for i in range(48):
-        im,d=base(960,160,'05 / NORTH SEA RESET')
+        im,d=base(960,160,'05 / WIND & WATER RESET')
         for row in range(3):
             points=[(x,90+row*20+int(6*math.sin(x/44+i/48*2*math.pi+row))) for x in range(24,937,3)]
             d.line(points,fill=[CYAN,'#368fa3','#255467'][row],width=2)
@@ -124,5 +124,5 @@ def banner(title,subtitle,name):
 
 if __name__=='__main__':
     OUT.mkdir(exist_ok=True)
-    for args in [('Philippe Godfroy','I turn operational chaos into software. Sometimes it becomes a product.','banner.svg'),('Indie workshop','Small apps. Useful details. The entire journey from idea to release.','indie.svg'),('Business analysis','From a messy workflow to a clear requirement and a testable outcome.','ba.svg'),('Professional profile','Software engineering, operational thinking and commercial experience.','professional.svg'),('Beyond the terminal','Philippe, also known as Kippie. Somewhere near the North Sea.','personal.svg')]: banner(*args)
+    for args in [('Philippe Godfroy','I turn operational chaos into software. Sometimes it becomes a product.','banner.svg'),('Indie workshop','Small apps. Useful details. The entire journey from idea to release.','indie.svg'),('Business analysis','From a messy workflow to a clear requirement and a testable outcome.','ba.svg'),('Professional profile','Software engineering, operational thinking and commercial experience.','professional.svg'),('Beyond the terminal','Philippe, also known as Kippie. Somewhere in Flanders, Belgium.','personal.svg')]: banner(*args)
     harbor(); terminal(); pipeline(); radar(); coast()

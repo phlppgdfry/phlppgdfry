@@ -44,7 +44,7 @@ Elk bord heeft een beschrijving, een project-README, gekoppelde repositories, ee
 - **In progress:** er wordt effectief aan gewerkt.
 - **Done:** er is controleerbaar bewijs dat het af is.
 
-Gepubliceerde versies en afgeronde verbeteringen hebben gesloten issues met bewijs. De 14 open issues (stand 22 oktober 2026) zijn gepland werk en worden niet als uitgevoerd voorgesteld. P1 is de volgende nuttige mijlpaal, P2 een latere verbetering. Inspanning 2/3/5 is relatief en geen aantal dagen.
+Gepubliceerde versies en afgeronde verbeteringen hebben gesloten issues met bewijs. De 14 open issues (gecontroleerd op 1 december 2026) zijn gepland werk en worden niet als uitgevoerd voorgesteld. P1 is de volgende nuttige mijlpaal, P2 een latere verbetering. Inspanning 2/3/5 is relatief en geen aantal dagen.
 
 Elk bord werkt naar drie mijlpalen:
 
