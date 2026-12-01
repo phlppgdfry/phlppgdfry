@@ -455,9 +455,9 @@ Earlier: the terminal operations simulator (October), the AI mailbox design pass
 
 | Repository | Latest push (UTC) |
 | :--- | :--- |
+| [make-enterprise-showcase](https://github.com/phlppgdfry/make-enterprise-showcase) | 2026-12-01 |
 | [github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence) | 2026-12-01 |
 | [accessflow-dotnet](https://github.com/phlppgdfry/accessflow-dotnet) | 2026-12-01 |
-| [make-enterprise-showcase](https://github.com/phlppgdfry/make-enterprise-showcase) | 2026-12-01 |
 | [real-estate-automation-workbench](https://github.com/phlppgdfry/real-estate-automation-workbench) | 2026-12-01 |
 | [standard-webhooks-vectors](https://github.com/phlppgdfry/standard-webhooks-vectors) | 2026-12-01 |
 
