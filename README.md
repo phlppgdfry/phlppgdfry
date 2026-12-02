@@ -79,7 +79,7 @@ Then I asked how often this happens across the whole database. A [reproducible c
 
 **In review:** [github/advisory-database (11)](https://github.com/github/advisory-database/pulls?q=is%3Apr+author%3Aphlppgdfry) · [badger/home (2)](https://github.com/badger/home/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/elevenlabs-python](https://github.com/elevenlabs/elevenlabs-python/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/showcase](https://github.com/elevenlabs/showcase/pulls?q=is%3Apr+author%3Aphlppgdfry) · [primer/react](https://github.com/primer/react/pulls?q=is%3Apr+author%3Aphlppgdfry) · [python-poetry/poetry-core](https://github.com/python-poetry/poetry-core/pulls?q=is%3Apr+author%3Aphlppgdfry) · [supabase/storage](https://github.com/supabase/storage/pulls?q=is%3Apr+author%3Aphlppgdfry)
 
-<sub>Snapshot: 2026-12-01 UTC · Pull requests to repositories I do not own, from GitHub search. Closed-unmerged and practice PRs are left out; advisory credits come from merged Advisory Database corrections.</sub>
+<sub>Snapshot: 2026-12-02 UTC · Pull requests to repositories I do not own, from GitHub search. Closed-unmerged and practice PRs are left out; advisory credits come from merged Advisory Database corrections.</sub>
 <!-- OSS:END -->
 
 | My own open tooling | What it does |
@@ -455,11 +455,11 @@ Earlier: the terminal operations simulator (October), the AI mailbox design pass
 
 | Repository | Latest push (UTC) |
 | :--- | :--- |
+| [portpulse](https://github.com/phlppgdfry/portpulse) | 2026-12-01 |
 | [make-enterprise-showcase](https://github.com/phlppgdfry/make-enterprise-showcase) | 2026-12-01 |
 | [github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence) | 2026-12-01 |
 | [accessflow-dotnet](https://github.com/phlppgdfry/accessflow-dotnet) | 2026-12-01 |
 | [real-estate-automation-workbench](https://github.com/phlppgdfry/real-estate-automation-workbench) | 2026-12-01 |
-| [standard-webhooks-vectors](https://github.com/phlppgdfry/standard-webhooks-vectors) | 2026-12-01 |
 
 **Latest releases from the release watchlist**
 
@@ -469,7 +469,7 @@ Earlier: the terminal operations simulator (October), the AI mailbox design pass
 - [Shipment Tracking · package-v0.2.0](https://github.com/phlppgdfry/shipment-tracking-platform/releases/tag/package-v0.2.0) (preview) — 2026-10-12
 - [Logistics KPI Utils · v0.2.0](https://github.com/phlppgdfry/logistics-kpi-utils/releases/tag/v0.2.0) (preview) — 2026-10-12
 
-<sub>Snapshot: 2026-12-01 UTC · Public, owned, non-fork repositories; profile repository excluded. Release watchlist: ClickTrack, Excel Hell, Storage Doctor, Yard Pulse, PortOps, Shipment Tracking and Logistics KPI Utils. Preview marks a GitHub pre-release.</sub>
+<sub>Snapshot: 2026-12-02 UTC · Public, owned, non-fork repositories; profile repository excluded. Release watchlist: ClickTrack, Excel Hell, Storage Doctor, Yard Pulse, PortOps, Shipment Tracking and Logistics KPI Utils. Preview marks a GitHub pre-release.</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Generated daily from public GitHub data. Repository activity reflects code pushes; releases link to their original notes.</sub>
