@@ -456,11 +456,11 @@ Earlier: the terminal operations simulator (October), the AI mailbox design pass
 
 | Repository | Latest push (UTC) |
 | :--- | :--- |
+| [enterprise-ai-workflow-manager](https://github.com/phlppgdfry/enterprise-ai-workflow-manager) | 2026-12-16 |
 | [harborvoice-ai](https://github.com/phlppgdfry/harborvoice-ai) | 2026-12-16 |
 | [accessflow-dotnet](https://github.com/phlppgdfry/accessflow-dotnet) | 2026-12-15 |
 | [docurelay-field](https://github.com/phlppgdfry/docurelay-field) | 2026-12-15 |
 | [Logistics-Master](https://github.com/phlppgdfry/Logistics-Master) | 2026-12-15 |
-| [ai-money-playbook](https://github.com/phlppgdfry/ai-money-playbook) | 2026-12-15 |
 
 **Latest releases from the release watchlist**
 
