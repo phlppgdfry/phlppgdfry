@@ -4,7 +4,7 @@
 
 These are dated releases, commits and documented validation events. Dates describe the linked public evidence, not an assumed project start or first-ever achievement.
 
-<!-- reviewed: 2026-12-01 · Milestone log -->
+<!-- reviewed: 2026-12-21 · Milestone log -->
 
 ## 7 June 2026 — A public Mac download
 
@@ -101,6 +101,30 @@ Documentation and tests showing how to contract-test agent tools offline, merged
 GitHub merged three corrections to the *Affected versions* of reviewed advisories (Seroval, Snipe-IT, music-metadata) and credits me as analyst on each. The same day, a census of the whole database found 60 more stale displayed ranges confirmed by the code; the four criticals are submitted.
 
 [GHSA-p6vx-979v-rg4c](https://github.com/advisories/GHSA-p6vx-979v-rg4c) · [GHSA-fc33-6w3q-538h](https://github.com/advisories/GHSA-fc33-6w3q-538h) · [GHSA-53v6-4h7p-p4gj](https://github.com/advisories/GHSA-53v6-4h7p-p4gj) · [Census](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/research/stale-range-census.md)
+
+## 3 December 2026 — Second merged Supabase Storage fix
+
+Savepoint names now use a per-transaction counter instead of a UUID, so PostgreSQL 15 and 16 no longer collect a new statement-statistics entry per transaction.
+
+[supabase/storage#1758](https://github.com/supabase/storage/pull/1758)
+
+## 7 December 2026 — Five advisory corrections merged
+
+The fourth and fifth corrections (music-metadata ID3v2, ammonia) were merged, bringing the analyst credits on reviewed GitHub advisories to five.
+
+[GHSA-jjpr-9cvf-cq55](https://github.com/advisories/GHSA-jjpr-9cvf-cq55) · [GHSA-m6mh-2hw2-555x](https://github.com/advisories/GHSA-m6mh-2hw2-555x)
+
+## 20 December 2026 — First merged fix in Python packaging
+
+poetry-core now accepts valid markers with the quoted value on the left of a comparison. The bug was found by a differential test of `packaging`, uv and poetry-core.
+
+[python-poetry/poetry-core#1006](https://github.com/python-poetry/poetry-core/pull/1006) · [python-packaging-differential](https://github.com/phlppgdfry/python-packaging-differential)
+
+## 21 December 2026 — Codegeist 2026 submission
+
+Advisory Range Check, a Jira app with a Rovo agent and a companion GitHub Action, was submitted to Atlassian Codegeist 2026 with a public demo video. No result yet; winners are announced on 15 February 2027.
+
+[Repository](https://github.com/phlppgdfry/advisory-range-check) · [Demo video](https://www.youtube.com/watch?v=wgMy5rrF9vc) · [GitHub Action](https://github.com/phlppgdfry/advisory-range-action)
 
 ## What belongs here next?
 

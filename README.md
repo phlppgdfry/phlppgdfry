@@ -46,22 +46,21 @@ philippe:
 
 ## Now shipping
 
-<!-- reviewed: 2026-12-01 · Now shipping -->
+<!-- reviewed: 2026-12-21 · Now shipping -->
 
-**1 December 2026 · My first three GitHub Advisory Database corrections were merged.** Each advisory showed an *Affected versions* range that stopped too early, so a release that still contained the vulnerable code looked safe to anyone reading the advisory page. I proved each gap from the published packages and their git tags, and GitHub now credits me as **analyst** on [Seroval](https://github.com/advisories/GHSA-p6vx-979v-rg4c), [Snipe-IT](https://github.com/advisories/GHSA-fc33-6w3q-538h) and [music-metadata](https://github.com/advisories/GHSA-53v6-4h7p-p4gj).
+**21 December 2026 · Advisory Range Check entered in Codegeist 2026.** A GitHub advisory stores its affected versions twice: the machine range Dependabot reads, and the text people read on the page. When they disagree, a release still missing the fix looks safe. [Advisory Range Check](https://github.com/phlppgdfry/advisory-range-check) is a Jira app with a Rovo agent that scans lockfiles or a repository, checks every pinned version live against OSV.dev, flags that drift and files one fix issue per vulnerable dependency. The same check runs in CI as a [GitHub Action](https://github.com/marketplace/actions/advisory-range-check). [Watch the 4-minute demo →](https://www.youtube.com/watch?v=wgMy5rrF9vc) · [Paper (DOI)](https://doi.org/10.5281/zenodo.24747190)
 
-Then I asked how often this happens across the whole database. A [reproducible census](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/research/stale-range-census.md) went through 9,228 entries with a displayed range: 280 disagree with the machine data, 89 are confirmed by git ancestry and **60 by the code itself** (4 critical, 20 high). The four criticals are submitted as corrections.
+**20 December · [poetry-core#1006](https://github.com/python-poetry/poetry-core/pull/1006) merged.** Markers with the value on the left (`"linux" == sys_platform`) are valid, but Poetry rejected them. Found by the [pip/uv/Poetry differential suite](https://github.com/phlppgdfry/python-packaging-differential).
 
-[The tool: github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence) · [Write-up on dev.to](https://dev.to/phlppgdfry/the-vulnerable-releases-dependabot-never-warns-you-about-2leg) · [Earn your own first credit](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/first-advisory-credit.md)
+**Earlier this month**
 
-**Earlier this autumn**
+- **7 Dec** · fifth GitHub Advisory Database correction merged (ammonia); credited as **analyst** on 5 reviewed advisories.
+- **6 Dec** · [AEGIS](https://phlppgdfry.github.io/aegis-ai-security-lab-site/): a security scan lab that reports what each scanner really covered, including the run where Semgrep skipped 16 of 44 files.
+- **3 Dec** · [supabase/storage#1758](https://github.com/supabase/storage/pull/1758) merged: savepoint names no longer flood `pg_stat_statements`.
+- **1 Dec** · first three advisory corrections merged (Seroval, Snipe-IT, music-metadata), plus a [census](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/research/stale-range-census.md) of the whole database: 59 records where the page calls a vulnerable release safe, confirmed in the code.
+- **Nov** · [elevenlabs-js#484](https://github.com/elevenlabs/elevenlabs-js/pull/484) and [supabase/storage#1616](https://github.com/supabase/storage/pull/1616) merged; [Excel Hell v1.0.0](https://github.com/phlppgdfry/excel-hell/releases/tag/v1.0.0); [HarborVoice AI](https://github.com/phlppgdfry/harborvoice-ai).
 
-- **18 Nov** · [elevenlabs-js#484](https://github.com/elevenlabs/elevenlabs-js/pull/484) merged: documents how to contract-test agent tools offline.
-- **16 Nov** · [supabase/storage#1616](https://github.com/supabase/storage/pull/1616) merged: uploads now honour cancellation signals. Found and proven in the [Storage Engineering Lab](https://github.com/phlppgdfry/storage-engineering-lab).
-- **5 Nov** · [Excel Hell v1.0.0](https://github.com/phlppgdfry/excel-hell/releases/tag/v1.0.0): a legacy master-data cleansing pipeline for an ERP migration. [Walk the descent →](https://phlppgdfry.github.io/excel-hell/)
-- **Nov** · [HarborVoice AI](https://github.com/phlppgdfry/harborvoice-ai): ElevenLabs voice agents for a fictional port terminal, with tool contracts, human review and re-runnable evidence. [Open the workspace →](https://phlppgdfry.github.io/harborvoice-ai/app.html)
-
-[Every dated milestone →](MILESTONES.md)
+[All merged contributions with their evidence →](https://github.com/phlppgdfry/oss-contribution-portfolio) · [Every dated milestone →](MILESTONES.md)
 
 ## Open source & security
 
@@ -87,6 +86,7 @@ Then I asked how often this happens across the whole database. A [reproducible c
 | My own open tooling | What it does |
 | :--- | :--- |
 | [github-security-intelligence](https://github.com/phlppgdfry/github-security-intelligence) | `ghsi`: finds, verifies and drafts evidence-backed corrections to the GitHub Advisory Database. Open to contributors, with [good first issues](https://github.com/phlppgdfry/github-security-intelligence/labels/good%20first%20issue). |
+| [advisory-range-check](https://github.com/phlppgdfry/advisory-range-check) | Jira app + Rovo agent (Codegeist 2026) and a [GitHub Action](https://github.com/phlppgdfry/advisory-range-action): catch dependency versions an advisory page shows as safe while they are still vulnerable. |
 | [python-packaging-differential](https://github.com/phlppgdfry/python-packaging-differential) | 15,455 version and marker inputs through `packaging`, uv and poetry-core, with every difference explained and sourced. It found the bug behind [poetry-core#1006](https://github.com/python-poetry/poetry-core/pull/1006). |
 | [elevenlabs-webhook-conformance](https://github.com/phlppgdfry/elevenlabs-webhook-conformance) | The same 30 signed webhook inputs against the hand-written verifier of all eight official ElevenLabs SDKs. |
 | [standard-webhooks-vectors](https://github.com/phlppgdfry/standard-webhooks-vectors) | Prototype: shared test vectors for every Standard Webhooks library. |
@@ -435,14 +435,15 @@ The badge on the right is the one GitHub hands out at the finish line. It is ani
 
 ## Milestones
 
-<!-- reviewed: 2026-12-01 · Milestones -->
+<!-- reviewed: 2026-12-21 · Milestones -->
 
-- **1 December 2026:** three GitHub Advisory Database corrections merged, credited as analyst. [Census](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/research/stale-range-census.md)
+- **21 December 2026:** Advisory Range Check submitted to Codegeist 2026 (Jira app, Rovo agent, GitHub Action). [Demo](https://www.youtube.com/watch?v=wgMy5rrF9vc)
+- **20 December 2026:** first merged fix in the Python packaging ecosystem. [poetry-core#1006](https://github.com/python-poetry/poetry-core/pull/1006)
+- **1–7 December 2026:** five GitHub Advisory Database corrections merged, credited as analyst on each. [Census](https://github.com/phlppgdfry/github-security-intelligence/blob/main/docs/research/stale-range-census.md)
 - **18 November 2026:** first merged pull request to an ElevenLabs SDK. [elevenlabs-js#484](https://github.com/elevenlabs/elevenlabs-js/pull/484)
 - **16 November 2026:** first merged upstream bug fix, in Supabase Storage. [supabase/storage#1616](https://github.com/supabase/storage/pull/1616)
-- **5 November 2026:** Excel Hell v1.0.0, a migration-cleansing pipeline that refuses to sign off. [Release](https://github.com/phlppgdfry/excel-hell/releases/tag/v1.0.0)
 
-Earlier: the terminal operations simulator (October), the AI mailbox design passing 48/48 in CI (October), three packages working together in Shipment Desk (October), ClickTrack v1.0.2 (June).
+Earlier: Excel Hell v1.0.0 (November), the terminal operations simulator (October), the AI mailbox design passing 48/48 in CI (October), three packages working together in Shipment Desk (October), ClickTrack v1.0.2 (June).
 
 [Open the milestone log →](MILESTONES.md)
 

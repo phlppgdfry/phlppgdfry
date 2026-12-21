@@ -2,9 +2,9 @@
 
 [← Profile](README.md) · [Apps](INDIE_DEV.md) · [Business analysis](BA_PROFILE.md) · [Professional](PROFESSIONAL.md)
 
-<!-- reviewed: 2026-12-01 · Project catalog -->
+<!-- reviewed: 2026-12-21 · Project catalog -->
 
-**Every public repository I own, 117 in total, reviewed on 1 December 2026.** Each repository is the source of truth for its implementation, limitations and licensing. A daily check fails when a new public repository is missing here.
+**Every public repository I own, 122 in total, reviewed on 21 December 2026.** Each repository is the source of truth for its implementation, limitations and licensing. A daily check fails when a new public repository is missing here.
 
 Apps, prototypes, case studies, experiments and learning labs sit together. Companies in case studies are fictional unless a README says otherwise, and figures are illustrative. **Scope** says how far a project got: an *experiment* or *learning build* is practice, a *case study* is analysis with working parts, a *release* has a tagged version.
 
@@ -24,6 +24,10 @@ Upstream fixes, advisory corrections and the tools that find them. Merged and op
 | [storage-engineering-lab](https://github.com/phlppgdfry/storage-engineering-lab) | Research lab | Reproducible Supabase Storage upload-cancellation experiments and regression tests behind the merged supabase/storage#1616. [Live →](https://phlppgdfry.github.io/storage-engineering-lab/) |
 | [production-grade-supabase-architecture](https://github.com/phlppgdfry/production-grade-supabase-architecture) | Reference lab | Supabase Storage reliability reference: TUS resumability, S3 multipart checks, atomic quotas and RLS tests, with a browser lab. |
 | [codeql-required-check-repro](https://github.com/phlppgdfry/codeql-required-check-repro) | Reproduction | Minimal repository reproducing CodeQL default setup with required checks on docs-only pull requests (GitHub Community discussion 212236). |
+| [advisory-range-check](https://github.com/phlppgdfry/advisory-range-check) | Forge app (Codegeist 2026 entry) | Jira issue panel and Rovo agent: scans lockfiles or a repository, flags versions an advisory page shows as safe while the machine range says vulnerable, and files one fix issue per dependency. [Demo video →](https://www.youtube.com/watch?v=wgMy5rrF9vc) |
+| [advisory-range-action](https://github.com/phlppgdfry/advisory-range-action) | GitHub Action (v1) | Fails CI when a pinned dependency is in the census of advisory pages that show a vulnerable release as safe. No network, no token. [Marketplace →](https://github.com/marketplace/actions/advisory-range-check) |
+| [aegis-ai-security-lab-site](https://github.com/phlppgdfry/aegis-ai-security-lab-site) | Research site | Dutch-language public site for a private security scan lab: method, a fixed synthetic demo and first runs reported with their scope gaps and false positives. [Live →](https://phlppgdfry.github.io/aegis-ai-security-lab-site/) |
+| [oss-contribution-portfolio](https://github.com/phlppgdfry/oss-contribution-portfolio) | Evidence index | Every merged upstream contribution with the review, the validation and its limits, verified against the GitHub API. |
 
 ## Product design & Figma
 
@@ -143,6 +147,7 @@ Two iPhone apps have private source and no repository: [ReflectBuddy](https://ap
 | [git-advanced-lab](https://github.com/phlppgdfry/git-advanced-lab) | Learning lab | Dutch-language Git practice: rebase, reset and revert, reflog recovery, cherry-pick and bisect. |
 | [bicep-lab](https://github.com/phlppgdfry/bicep-lab) | Learning lab | Azure Bicep lab: modular storage and Key Vault with a validate → what-if → deploy workflow. |
 | [management-methoden-nl](https://github.com/phlppgdfry/management-methoden-nl) | Learning lab | Dutch-language workshop on PRINCE2, PMI, IPMA, PM², AgilePM, Scrum, SAFe and ITIL. |
+| [royal-skills-academy](https://github.com/phlppgdfry/royal-skills-academy) | Learning app | Dutch-language entrepreneurship course I built for myself: seven academies, 156 lessons, scenarios, fictional cases, exams and a capstone, progress kept in the browser. [Live →](https://phlppgdfry.github.io/royal-skills-academy/) |
 | [open-source-licenses-guide](https://github.com/phlppgdfry/open-source-licenses-guide) | Reference guide | Practical guide to choosing an open-source license for a GitHub project. |
 
 ## Business analysis & transformation
