@@ -35,6 +35,10 @@ philippe:
 
 ## Start here
 
+**Try something useful:** [logistics demos & source](https://github.com/phlppgdfry/Logistics-Master#try-a-project-in-your-browser) · [Storage Doctor: reproduce a storage regression](https://phlppgdfry.github.io/storage-doctor/) · [merged upstream work and evidence](https://github.com/phlppgdfry/oss-contribution-portfolio).
+
+Found a confusing step or an incorrect result? A short report with what you tried, expected and observed helps me improve it. Use the relevant project's issue tracker; the source and contribution guides are linked from each project.
+
 | If you're here for… | Take this route |
 | :--- | :--- |
 | 🛡 Open source, security research and upstream fixes | [Open source & security](#open-source--security) |
