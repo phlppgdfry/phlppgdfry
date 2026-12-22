@@ -1,0 +1,857 @@
+{
+  "schema_version": 1,
+  "collected_at": "2026-12-22T02:53:31+00:00",
+  "account": "phlppgdfry",
+  "followers": 17,
+  "public_owned_repository_stars": 42,
+  "public_owned_repositories": 137,
+  "merged_upstream_prs": 9,
+  "unique_upstream_repositories": 4,
+  "unique_upstream_repository_stars": 4907,
+  "owned_repositories": [
+    {
+      "repository": "phlppgdfry/Logistics-Master",
+      "stars": 36,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/breakfast-delivery-platform",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/enterprise-ai-transformation",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/fabric-lottery-data-platform",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/phlppgdfry",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/terminal-operating-system-sim",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/zeebrugge-logistics-intel",
+      "stars": 1,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/accessflow-dotnet",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/advisory-database",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/advisory-range-action",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/advisory-range-check",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/aegis-ai-security-lab-site",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/agentic-workflow-platform",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/ai-money-playbook",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/ai-transformation-consulting-playbook",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/ai-transformation-playbook",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/ai-transformation-scale-case",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/airtable-enterprise-platform",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/azure-ai-rag-knowledge-assistant",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/beehiiv-growth-os",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/belgium-mobility-weather-etl",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/belgium-pulse",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/bicep-lab",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/boltons",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/buffer-ai-content-operations",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/buildflow-digital-transformation",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/business-central-agentic-operations",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/business-central-implementation-case",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/cargo-dwell-time-analysis",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/ClickTrack",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/codeql-required-check-repro",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/compliance-connector-poc",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/compliance-pitch",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/construction-digital-transformation",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/copilot-leerpad",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/csp-zeebrugge-toolkit",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/customer-churn-analysis",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/delay-dna",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+    },
+    {
+      "repository": "phlppgdfry/devdna",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/digital-transformation-analyst-portfolio",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/docurelay-field",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/eco-match-engine",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+    },
+    {
+      "repository": "phlppgdfry/ecs-digital-twin",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+    },
+    {
+      "repository": "phlppgdfry/ecs-ecoload",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+    },
+    {
+      "repository": "phlppgdfry/elevenlabs-js",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/elevenlabs-python",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/elevenlabs-webhook-conformance",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/enterprise-ai-accounting-copilot",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/enterprise-ai-agent-governance",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/enterprise-ai-automation-hub",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/enterprise-ai-content-studio",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/enterprise-ai-evals-governance",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/enterprise-ai-executive-briefing-engine",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/enterprise-ai-product-design-studio",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/enterprise-ai-workflow-manager",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/enterprise-tech-stack",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+    },
+    {
+      "repository": "phlppgdfry/environmental-sensor-data-platform",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/examples",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/excel-hell",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/fieldops-360",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/finrisk-ai",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/founder-os",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/gdpr-compliance-checker",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+    },
+    {
+      "repository": "phlppgdfry/GH-900-foundations-lab",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/git-advanced-lab",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/git-personality-profiler",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/github-security-intelligence",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/grafana-observability-lab",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/gymlabb-platform-spec",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/harbor-pulse",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/harborvoice-ai",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/health-intake-pipeline",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/home",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/hr-analytics-segmentation",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/ico-job-blueprint",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/ico-role-execution",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/langgraph-multi-agent-system",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/ledgerflow-belgium",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/LocalMind",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/logistics-ai-automation-case-study",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/logistics-kpi-utils",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/make-enterprise-showcase",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/management-methoden-nl",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/manufacturing-erp-migration-programme",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/manufacturing-process-architecture-case",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/manufacturing-quality-replanning-case",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/micro-foundry-lab",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/microsoft-copilot-studio-automation",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/MirrorMate-App",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/MongoDB-lab-1",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/occupational-health-analysis-case",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/open-source-licenses-guide",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/oss-contribution-portfolio",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/pcf-yard-pulse",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/pinecone-vector-forge",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/poetry-core",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/port-container-tracker",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/port-logistics-optimization",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+    },
+    {
+      "repository": "phlppgdfry/portflow-terminal-case-study",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/portops-ai",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/portpulse",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/production-grade-supabase-architecture",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/pytest",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/python-data-analytics-lab",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/python-data-analytics-project",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/python-packaging-differential",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/quayready",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/react",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/real-estate-automation-workbench",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/reviewell-ai-search-optimization",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/royal-skills-academy",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/sales-analytics-crm-data-quality-case",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/shipment-exception-management-business-analysis",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/shipment-tracking-platform",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/shortsea-booking-functional-analysis",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/showcase",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/signal-trust-network",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/skills",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/skills-inference-product-case",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/skills-intelligence-implementation-case",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/skillsbridge-showcase",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/sme-copilot-agent-automation-case",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/stack-rules",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/standard-webhooks",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/standard-webhooks-vectors",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/storage",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/storage-doctor",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/storage-engineering-lab",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/storm-night-disruption-business-analysis",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/studio-noord-design-case-study",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/vessel-eta-tracker",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/virtual-universe-26",
+      "stars": 0,
+      "fork": true,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/VoltYard",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/warehouse-optimization-advisor",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+    },
+    {
+      "repository": "phlppgdfry/workwear-erp-lab",
+      "stars": 0,
+      "fork": false,
+      "archived": false
+    },
+    {
+      "repository": "phlppgdfry/YardEx",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+    },
+    {
+      "repository": "phlppgdfry/YardExx",
+      "stars": 0,
+      "fork": false,
+      "archived": true
+    }
+  ],
+  "upstream_repositories": [
+    {
+      "repository": "elevenlabs/elevenlabs-js",
+      "stars": 456,
+      "merged_prs": 1
+    },
+    {
+      "repository": "github/advisory-database",
+      "stars": 2604,
+      "merged_prs": 5
+    },
+    {
+      "repository": "python-poetry/poetry-core",
+      "stars": 483,
+      "merged_prs": 1
+    },
+    {
+      "repository": "supabase/storage",
+      "stars": 1364,
+      "merged_prs": 2
+    }
+  ]
+}

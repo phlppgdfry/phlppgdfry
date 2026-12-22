@@ -2,6 +2,10 @@
 
 [← Profile](README.md)
 
+## Measure public reach
+
+Run `python3 scripts/measure_reach.py` with the existing authenticated GitHub CLI to update [the reach report](REACH.md) and a dated JSON snapshot in `data/reach/`. It collects public owned stars, followers and merged contributions, counting each upstream repository's stars once. Collection failure preserves previous files; incomplete searches stop rather than publishing partial totals. This manual tool does not refresh GitRanks or create commits, stars, issues or messages. Compare dated snapshots alongside actual user feedback; the metrics do not measure code quality or establish an official rank.
+
 ## Content map
 
 - `README.md`: curated front page, seven featured projects, a generated open-source block and generated public activity.
