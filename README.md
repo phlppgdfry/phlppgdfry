@@ -85,7 +85,7 @@ Found a confusing step or an incorrect result? A short report with what you trie
 
 **In review:** [github/advisory-database (30)](https://github.com/github/advisory-database/pulls?q=is%3Apr+author%3Aphlppgdfry) · [pypa/advisory-database (6)](https://github.com/pypa/advisory-database/pulls?q=is%3Apr+author%3Aphlppgdfry) · [badger/home (2)](https://github.com/badger/home/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/elevenlabs-python (2)](https://github.com/elevenlabs/elevenlabs-python/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/showcase](https://github.com/elevenlabs/showcase/pulls?q=is%3Apr+author%3Aphlppgdfry) · [mahmoud/boltons](https://github.com/mahmoud/boltons/pulls?q=is%3Apr+author%3Aphlppgdfry) · [primer/react](https://github.com/primer/react/pulls?q=is%3Apr+author%3Aphlppgdfry) · [pytest-dev/pytest](https://github.com/pytest-dev/pytest/pulls?q=is%3Apr+author%3Aphlppgdfry) · [standard-webhooks/standard-webhooks](https://github.com/standard-webhooks/standard-webhooks/pulls?q=is%3Apr+author%3Aphlppgdfry)
 
-<sub>Snapshot: 2026-12-24 UTC · Pull requests to repositories I do not own, from GitHub search. Closed-unmerged and practice PRs are left out; advisory credits come from merged Advisory Database corrections.</sub>
+<sub>Snapshot: 2026-12-25 UTC · Pull requests to repositories I do not own, from GitHub search. Closed-unmerged and practice PRs are left out; advisory credits come from merged Advisory Database corrections.</sub>
 <!-- OSS:END -->
 
 | My own open tooling | What it does |
@@ -477,7 +477,7 @@ Earlier: Excel Hell v1.0.0 (November), the terminal operations simulator (Octobe
 - [Shipment Tracking · package-v0.2.0](https://github.com/phlppgdfry/shipment-tracking-platform/releases/tag/package-v0.2.0) (preview) — 2026-10-12
 - [Logistics KPI Utils · v0.2.0](https://github.com/phlppgdfry/logistics-kpi-utils/releases/tag/v0.2.0) (preview) — 2026-10-12
 
-<sub>Snapshot: 2026-12-24 UTC · Public, owned, non-fork repositories; profile repository excluded. Release watchlist: ClickTrack, Excel Hell, Storage Doctor, Yard Pulse, PortOps, Shipment Tracking and Logistics KPI Utils. Preview marks a GitHub pre-release.</sub>
+<sub>Snapshot: 2026-12-25 UTC · Public, owned, non-fork repositories; profile repository excluded. Release watchlist: ClickTrack, Excel Hell, Storage Doctor, Yard Pulse, PortOps, Shipment Tracking and Logistics KPI Utils. Preview marks a GitHub pre-release.</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Generated daily from public GitHub data. Repository activity reflects code pushes; releases link to their original notes.</sub>
