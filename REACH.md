@@ -2,25 +2,25 @@
 
 [← Profile](README.md)
 
-Collected: 2026-12-22T02:53:31+00:00. Source: public GitHub API data.
+Collected: 2026-12-27T01:49:28+00:00. Source: public GitHub API data.
 
 These are reach indicators, not a measure of code quality or an official GitRanks score. GitRanks has its own discovery, review and refresh rules; no tier is inferred here.
 
 | Indicator | Current | Change since previous snapshot |
 | --- | ---: | ---: |
-| Public owned repository stars | 42 | — |
-| Followers | 17 | — |
-| Merged upstream PRs | 9 | — |
-| Unique upstream repositories | 4 | — |
-| Stars across unique upstream repositories | 4,907 | — |
+| Public owned repository stars | 43 | +1 |
+| Followers | 17 | +0 |
+| Merged upstream PRs | 11 | +2 |
+| Unique upstream repositories | 5 | +1 |
+| Stars across unique upstream repositories | 6,150 | +1,243 |
 
-Comparison: first snapshot; no comparison yet.
+Comparison: 2026-12-22T02:53:31+00:00.
 
 ## Most-starred owned repositories
 
 | Repository | Stars |
 | --- | ---: |
-| [phlppgdfry/Logistics-Master](https://github.com/phlppgdfry/Logistics-Master) | 36 |
+| [phlppgdfry/Logistics-Master](https://github.com/phlppgdfry/Logistics-Master) | 37 |
 | [phlppgdfry/breakfast-delivery-platform](https://github.com/phlppgdfry/breakfast-delivery-platform) | 1 |
 | [phlppgdfry/enterprise-ai-transformation](https://github.com/phlppgdfry/enterprise-ai-transformation) | 1 |
 | [phlppgdfry/fabric-lottery-data-platform](https://github.com/phlppgdfry/fabric-lottery-data-platform) | 1 |
@@ -32,10 +32,11 @@ Each public upstream repository counts once in the star sum, even when several P
 
 | Repository | Merged PRs | Repository stars |
 | --- | ---: | ---: |
-| [elevenlabs/elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js) | 1 | 456 |
-| [github/advisory-database](https://github.com/github/advisory-database) | 5 | 2,604 |
+| [elevenlabs/elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js) | 1 | 457 |
+| [github/advisory-database](https://github.com/github/advisory-database) | 6 | 2,611 |
 | [python-poetry/poetry-core](https://github.com/python-poetry/poetry-core) | 1 | 483 |
-| [supabase/storage](https://github.com/supabase/storage) | 2 | 1,364 |
+| [rustsec/advisory-db](https://github.com/rustsec/advisory-db) | 1 | 1,236 |
+| [supabase/storage](https://github.com/supabase/storage) | 2 | 1,363 |
 
 ## Collection scope
 
