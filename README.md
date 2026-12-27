@@ -50,7 +50,11 @@ Found a confusing step or an incorrect result? A short report with what you trie
 
 ## Now shipping
 
-<!-- reviewed: 2026-12-21 · Now shipping -->
+<!-- reviewed: 2026-12-27 · Now shipping -->
+
+**23 December 2026 · [RustSec #3813](https://github.com/rustsec/advisory-db/pull/3813) merged.** Two different Wasmtime advisories had acquired each other's CVE/GHSA aliases. The correction separates their identities so downstream consumers can distinguish the bugs and their release boundaries. This brings the accepted GitHub work to **11 merged PRs across 5 external repositories**. [Verified contribution inventory →](https://github.com/phlppgdfry/oss-contribution-portfolio)
+
+**Review follow-up, 27 December:** [pytest #15523](https://github.com/pytest-dev/pytest/pull/15523) now handles an exception whose `__str__` raises without crashing the debugger. Two new subprocess regressions cover safe representation and multiline hints; all 35 hosted headchecks pass. Maintainer re-review and merge remain pending.
 
 **21 December 2026 · Advisory Range Check entered in Codegeist 2026.** A GitHub advisory stores its affected versions twice: the machine range Dependabot reads, and the text people read on the page. When they disagree, a release still missing the fix looks safe. [Advisory Range Check](https://github.com/phlppgdfry/advisory-range-check) is a Jira app with a Rovo agent that scans lockfiles or a repository, checks every pinned version live against OSV.dev, flags that drift and files one fix issue per vulnerable dependency. The same check runs in CI as a [GitHub Action](https://github.com/marketplace/actions/advisory-range-check). [Watch the 4-minute demo →](https://www.youtube.com/watch?v=wgMy5rrF9vc) · [Paper (DOI)](https://doi.org/10.5281/zenodo.24747190)
 

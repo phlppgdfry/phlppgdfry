@@ -4,7 +4,7 @@
 
 These are dated releases, commits and documented validation events. Dates describe the linked public evidence, not an assumed project start or first-ever achievement.
 
-<!-- reviewed: 2026-12-21 · Milestone log -->
+<!-- reviewed: 2026-12-27 · Milestone log -->
 
 ## 7 June 2026 — A public Mac download
 
@@ -125,6 +125,12 @@ poetry-core now accepts valid markers with the quoted value on the left of a com
 Advisory Range Check, a Jira app with a Rovo agent and a companion GitHub Action, was submitted to Atlassian Codegeist 2026 with a public demo video. No result yet; winners are announced on 15 February 2027.
 
 [Repository](https://github.com/phlppgdfry/advisory-range-check) · [Demo video](https://www.youtube.com/watch?v=wgMy5rrF9vc) · [GitHub Action](https://github.com/phlppgdfry/advisory-range-action)
+
+## 23 December 2026 — Five external GitHub repositories with accepted work
+
+RustSec merged the correction separating aliases belonging to two different Wasmtime advisories. Together with ElevenLabs JS, Supabase Storage, GitHub Advisory Database and Poetry Core, this brings the verified inventory to eleven merged PRs in five external GitHub repositories.
+
+[rustsec/advisory-db#3813](https://github.com/rustsec/advisory-db/pull/3813) · [Verified inventory](https://github.com/phlppgdfry/oss-contribution-portfolio/blob/main/contributions.json)
 
 ## What belongs here next?
 
