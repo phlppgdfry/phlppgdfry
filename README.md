@@ -74,6 +74,8 @@ Found a confusing step or an incorrect result? A short report with what you trie
 
 **Small, proven fixes to software other people depend on.** Every pull request comes with a reproduction and tests. When the bug is in data instead of code, the correction comes with the registry artifact that proves it.
 
+[![GitLab Contributor Stats](https://contributors.gitlab.com/users/phlppgdfry/banner.svg)](https://contributors.gitlab.com/users/phlppgdfry)
+
 <!-- OSS:START -->
 **11 merged upstream** · **46 in review** · [all pull requests](https://github.com/search?q=is%3Apr+author%3Aphlppgdfry+-user%3Aphlppgdfry&type=pullrequests&s=created&o=desc)
 
