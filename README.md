@@ -35,7 +35,7 @@ philippe:
 
 ## Start here
 
-**Try something useful:** [logistics demos & source](https://github.com/phlppgdfry/Logistics-Master#try-a-project-in-your-browser) · [Storage Doctor: reproduce a storage regression](https://phlppgdfry.github.io/storage-doctor/) · [merged upstream work and evidence](https://github.com/phlppgdfry/oss-contribution-portfolio).
+**Try something useful:** [PortPulse: analyse a visit CSV locally](https://phlppgdfry.github.io/portpulse/) · [logistics demos & source](https://github.com/phlppgdfry/Logistics-Master#try-a-project-in-your-browser) · [Storage Doctor: reproduce a storage regression](https://phlppgdfry.github.io/storage-doctor/) · [merged upstream work and evidence](https://github.com/phlppgdfry/oss-contribution-portfolio).
 
 Found a confusing step or an incorrect result? A short report with what you tried, expected and observed helps me improve it. Use the relevant project's issue tracker; the source and contribution guides are linked from each project.
 
@@ -50,11 +50,15 @@ Found a confusing step or an incorrect result? A short report with what you trie
 
 ## Now shipping
 
-<!-- reviewed: 2026-12-27 · Now shipping -->
+<!-- reviewed: 2026-12-30 · Now shipping -->
 
-**23 December 2026 · [RustSec #3813](https://github.com/rustsec/advisory-db/pull/3813) merged.** Two different Wasmtime advisories had acquired each other's CVE/GHSA aliases. The correction separates their identities so downstream consumers can distinguish the bugs and their release boundaries. This brings the accepted GitHub work to **11 merged PRs across 5 external repositories**. [Verified contribution inventory →](https://github.com/phlppgdfry/oss-contribution-portfolio)
+**30 December 2026 · [PortPulse](https://github.com/phlppgdfry/portpulse/pull/6): local CSV analysis and reports.** Import completed visits, filter UTC arrival dates/shifts, inspect waiting times and download CSV or a printable HTML report. Imported data stays in browser memory and is separate from the synthetic terminal scenarios. Desktop/mobile browser checks pass; independent human usability testing remains unperformed.
 
-**Review follow-up, 27 December:** [pytest #15523](https://github.com/pytest-dev/pytest/pull/15523) now handles an exception whose `__str__` raises without crashing the debugger. Two new subprocess regressions cover safe representation and multiline hints; all 35 hosted headchecks pass. Maintainer re-review and merge remain pending.
+**29 December 2026 · [Craft CMS advisory correction #13188](https://github.com/github/advisory-database/pull/13188) merged.** The displayed affected range now includes 5.5.7 while preserving the structured reviewed range. Accepted GitHub work now totals **12 merged PRs across 5 external repositories**. [Verified inventory →](https://github.com/phlppgdfry/oss-contribution-portfolio)
+
+**23 December 2026 · [RustSec #3813](https://github.com/rustsec/advisory-db/pull/3813) merged.** Two different Wasmtime advisories had acquired each other's CVE/GHSA aliases. The correction separates their identities so downstream consumers can distinguish the bugs and their release boundaries. This was the fifth external repository with accepted GitHub work.
+
+**Review follow-up, 27 December:** [pytest #15523](https://github.com/pytest-dev/pytest/pull/15523) now handles an exception whose `__str__` raises without crashing the debugger. Two new subprocess regressions cover safe representation and multiline hints; all 37 hosted headchecks were green at the 30 December check. Maintainer re-review and merge remain pending.
 
 **21 December 2026 · Advisory Range Check entered in Codegeist 2026.** A GitHub advisory stores its affected versions twice: the machine range Dependabot reads, and the text people read on the page. When they disagree, a release still missing the fix looks safe. [Advisory Range Check](https://github.com/phlppgdfry/advisory-range-check) is a Jira app with a Rovo agent that scans lockfiles or a repository, checks every pinned version live against OSV.dev, flags that drift and files one fix issue per vulnerable dependency. The same check runs in CI as a [GitHub Action](https://github.com/marketplace/actions/advisory-range-check). [Watch the 4-minute demo →](https://www.youtube.com/watch?v=wgMy5rrF9vc) · [Paper (DOI)](https://doi.org/10.5281/zenodo.24747190)
 
