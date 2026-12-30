@@ -77,7 +77,7 @@ Found a confusing step or an incorrect result? A short report with what you trie
 [![GitLab Contributor Stats](https://contributors.gitlab.com/users/phlppgdfry/banner.svg)](https://contributors.gitlab.com/users/phlppgdfry)
 
 <!-- OSS:START -->
-**11 merged upstream** · **46 in review** · [all pull requests](https://github.com/search?q=is%3Apr+author%3Aphlppgdfry+-user%3Aphlppgdfry&type=pullrequests&s=created&o=desc)
+**12 merged upstream** · **46 in review** · [all pull requests](https://github.com/search?q=is%3Apr+author%3Aphlppgdfry+-user%3Aphlppgdfry&type=pullrequests&s=created&o=desc)
 
 | Merged code | Change | Merged |
 | :--- | :--- | :--- |
@@ -87,11 +87,11 @@ Found a confusing step or an incorrect result? A short report with what you trie
 | [elevenlabs/elevenlabs-js#484](https://github.com/elevenlabs/elevenlabs-js/pull/484) | docs\(agents\): demonstrate offline application tool contract testing | 2026-11-18 |
 | [supabase/storage#1616](https://github.com/supabase/storage/pull/1616) | fix\(file\): honor upload cancellation signals | 2026-11-16 |
 
-**Credited as analyst** on 6 reviewed GitHub security advisories: [GHSA-vwmf-pq79-vjvx](https://github.com/advisories/GHSA-vwmf-pq79-vjvx) (langflow) · [GHSA-m6mh-2hw2-555x](https://github.com/advisories/GHSA-m6mh-2hw2-555x) (ammonia) · [GHSA-jjpr-9cvf-cq55](https://github.com/advisories/GHSA-jjpr-9cvf-cq55) (music-metadata) · [GHSA-fc33-6w3q-538h](https://github.com/advisories/GHSA-fc33-6w3q-538h) (Snipe-IT) · [GHSA-p6vx-979v-rg4c](https://github.com/advisories/GHSA-p6vx-979v-rg4c) (Seroval) · [GHSA-53v6-4h7p-p4gj](https://github.com/advisories/GHSA-53v6-4h7p-p4gj) (music-metadata)
+**Credited as analyst** on 7 reviewed GitHub security advisories: [GHSA-x684-96hh-833x](https://github.com/advisories/GHSA-x684-96hh-833x) (craftcms/cms) · [GHSA-vwmf-pq79-vjvx](https://github.com/advisories/GHSA-vwmf-pq79-vjvx) (langflow) · [GHSA-m6mh-2hw2-555x](https://github.com/advisories/GHSA-m6mh-2hw2-555x) (ammonia) · [GHSA-jjpr-9cvf-cq55](https://github.com/advisories/GHSA-jjpr-9cvf-cq55) (music-metadata) · [GHSA-fc33-6w3q-538h](https://github.com/advisories/GHSA-fc33-6w3q-538h) (Snipe-IT) · [GHSA-p6vx-979v-rg4c](https://github.com/advisories/GHSA-p6vx-979v-rg4c) (Seroval) · [GHSA-53v6-4h7p-p4gj](https://github.com/advisories/GHSA-53v6-4h7p-p4gj) (music-metadata)
 
 **In review:** [github/advisory-database (30)](https://github.com/github/advisory-database/pulls?q=is%3Apr+author%3Aphlppgdfry) · [pypa/advisory-database (6)](https://github.com/pypa/advisory-database/pulls?q=is%3Apr+author%3Aphlppgdfry) · [badger/home (2)](https://github.com/badger/home/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/elevenlabs-python (2)](https://github.com/elevenlabs/elevenlabs-python/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/elevenlabs-js](https://github.com/elevenlabs/elevenlabs-js/pulls?q=is%3Apr+author%3Aphlppgdfry) · [elevenlabs/showcase](https://github.com/elevenlabs/showcase/pulls?q=is%3Apr+author%3Aphlppgdfry) · [mahmoud/boltons](https://github.com/mahmoud/boltons/pulls?q=is%3Apr+author%3Aphlppgdfry) · [primer/react](https://github.com/primer/react/pulls?q=is%3Apr+author%3Aphlppgdfry) · [pytest-dev/pytest](https://github.com/pytest-dev/pytest/pulls?q=is%3Apr+author%3Aphlppgdfry) · [standard-webhooks/standard-webhooks](https://github.com/standard-webhooks/standard-webhooks/pulls?q=is%3Apr+author%3Aphlppgdfry)
 
-<sub>Snapshot: 2026-12-29 UTC · Pull requests to repositories I do not own, from GitHub search. Closed-unmerged and practice PRs are left out; advisory credits come from merged Advisory Database corrections.</sub>
+<sub>Snapshot: 2026-12-30 UTC · Pull requests to repositories I do not own, from GitHub search. Closed-unmerged and practice PRs are left out; advisory credits come from merged Advisory Database corrections.</sub>
 <!-- OSS:END -->
 
 | My own open tooling | What it does |
@@ -469,11 +469,11 @@ Earlier: Excel Hell v1.0.0 (November), the terminal operations simulator (Octobe
 
 | Repository | Latest push (UTC) |
 | :--- | :--- |
-| [digital-transformation-analyst-portfolio](https://github.com/phlppgdfry/digital-transformation-analyst-portfolio) | 2026-12-29 |
-| [ledgerflow-belgium](https://github.com/phlppgdfry/ledgerflow-belgium) | 2026-12-28 |
-| [workwear-erp-lab](https://github.com/phlppgdfry/workwear-erp-lab) | 2026-12-28 |
-| [royal-skills-academy](https://github.com/phlppgdfry/royal-skills-academy) | 2026-12-28 |
-| [ai-money-playbook](https://github.com/phlppgdfry/ai-money-playbook) | 2026-12-28 |
+| [storage-doctor](https://github.com/phlppgdfry/storage-doctor) | 2026-12-30 |
+| [construction-digital-transformation](https://github.com/phlppgdfry/construction-digital-transformation) | 2026-12-30 |
+| [reviewell-ai-search-optimization](https://github.com/phlppgdfry/reviewell-ai-search-optimization) | 2026-12-30 |
+| [portpulse](https://github.com/phlppgdfry/portpulse) | 2026-12-30 |
+| [LocalMind](https://github.com/phlppgdfry/LocalMind) | 2026-12-30 |
 
 **Latest releases from the release watchlist**
 
@@ -483,7 +483,7 @@ Earlier: Excel Hell v1.0.0 (November), the terminal operations simulator (Octobe
 - [Shipment Tracking · package-v0.2.0](https://github.com/phlppgdfry/shipment-tracking-platform/releases/tag/package-v0.2.0) (preview) — 2026-10-12
 - [Logistics KPI Utils · v0.2.0](https://github.com/phlppgdfry/logistics-kpi-utils/releases/tag/v0.2.0) (preview) — 2026-10-12
 
-<sub>Snapshot: 2026-12-29 UTC · Public, owned, non-fork repositories; profile repository excluded. Release watchlist: ClickTrack, Excel Hell, Storage Doctor, Yard Pulse, PortOps, Shipment Tracking and Logistics KPI Utils. Preview marks a GitHub pre-release.</sub>
+<sub>Snapshot: 2026-12-30 UTC · Public, owned, non-fork repositories; profile repository excluded. Release watchlist: ClickTrack, Excel Hell, Storage Doctor, Yard Pulse, PortOps, Shipment Tracking and Logistics KPI Utils. Preview marks a GitHub pre-release.</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Generated daily from public GitHub data. Repository activity reflects code pushes; releases link to their original notes.</sub>
