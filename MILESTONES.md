@@ -4,7 +4,7 @@
 
 These are dated releases, commits and documented validation events. Dates describe the linked public evidence, not an assumed project start or first-ever achievement.
 
-<!-- reviewed: 2026-12-27 · Milestone log -->
+<!-- reviewed: 2026-12-30 · Milestone log -->
 
 ## 7 June 2026 — A public Mac download
 
@@ -131,6 +131,18 @@ Advisory Range Check, a Jira app with a Rovo agent and a companion GitHub Action
 RustSec merged the correction separating aliases belonging to two different Wasmtime advisories. Together with ElevenLabs JS, Supabase Storage, GitHub Advisory Database and Poetry Core, this brings the verified inventory to eleven merged PRs in five external GitHub repositories.
 
 [rustsec/advisory-db#3813](https://github.com/rustsec/advisory-db/pull/3813) · [Verified inventory](https://github.com/phlppgdfry/oss-contribution-portfolio/blob/main/contributions.json)
+
+## 29 December 2026 — Twelfth accepted upstream PR
+
+GitHub Advisory Database merged the Craft CMS displayed-range correction, preserving the structured reviewed range. The accepted inventory reaches twelve GitHub PRs in the same five repositories; this does not add another unique repository to the contribution star sum.
+
+[github/advisory-database#13188](https://github.com/github/advisory-database/pull/13188)
+
+## 30 December 2026 — Local visit-data workflow shipped
+
+PortPulse now imports completed-visit CSVs locally, filters UTC arrival dates/shifts, calculates waiting-time summaries and exports CSV plus a printable HTML report. Imported data stays separate from the synthetic terminal scenarios. Both the standalone source and Logistics-Master snapshot passed 14 unit and 14 desktop/mobile browser checks. Real human usability sessions remain unperformed.
+
+[PortPulse #6](https://github.com/phlppgdfry/portpulse/pull/6) · [Logistics-Master #38](https://github.com/phlppgdfry/Logistics-Master/pull/38) · [Verification](https://github.com/phlppgdfry/portpulse/blob/master/docs/VERIFICATION-2026-12-29.md)
 
 ## What belongs here next?
 
